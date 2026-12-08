@@ -1,0 +1,6469 @@
+{
+    "version": "v0.1",
+    "released": "2026-12-08",
+    "license": "CC-BY-4.0",
+    "brands": [
+        {
+            "id": "00de49e4-5ced-45b8-bc33-62d05569fa60",
+            "name": "EZR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "01206bc7-89ac-4bf8-91f9-a6c2c1d62c5b",
+            "name": "Maglula ltd.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "01399d30-3bc5-46c6-9e15-e9cb67cdb944",
+            "name": "Mission First Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "01588093-ef8f-4481-ba11-adccf2c50d7a",
+            "name": "Magpump",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "015d0923-b547-4fd4-ad53-78e19349c0ed",
+            "name": "American Tactical Inc-ATI",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "01a0de94-e7aa-7d97-83ae-06e262b5ce21",
+            "name": "Tricer",
+            "description": "outdoor equipment manufacturer that designs and builds ultralight tripods, bipods, and glassing accessories engineered to maximize stability and minimize pack weight for backcountry hunters and precision shooters",
+            "url": "https://tricer.com/"
+        },
+        {
+            "id": "01b0aedf-84f1-4c48-9cb5-2624a04b3d19",
+            "name": "Iray",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "021ebc9a-38ed-4a02-ab5c-f6de8a0447ec",
+            "name": "Nemo Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0245c2cc-7bd8-4693-8d6c-35d295ada343",
+            "name": "Jacob Grey",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "028432f3-f60f-4cf8-b260-0aca06114f9d",
+            "name": "Grip Pod",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "02a04316-b349-484d-8e4a-c35fc70c0946",
+            "name": "Lockdown",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "034160c3-824e-4f01-bd9a-c6eb828b88c1",
+            "name": "Barnes",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "036a822d-24d0-41e7-bcc2-4d6921d572b9",
+            "name": "Realtree",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "036b6576-7117-4fe6-aded-4e078824d0a1",
+            "name": "Bianchi",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "037981ea-0d6a-41cd-9c4c-a955fcc722f2",
+            "name": "G5 Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "03d11636-48f4-4458-adb3-8683e81fbfc0",
+            "name": "Outdoor Edge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "03d77354-e1fa-407d-9fe8-2b7af2b995af",
+            "name": "Shield Sights",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "03de45b6-f42e-44da-a0f2-fedb334d7ae9",
+            "name": "Fusion Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0435f937-aebb-4482-b321-fcdbefdaa2bf",
+            "name": "Thermold Products Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "04360cdc-36d4-4d46-8383-14026ff63a3d",
+            "name": "Lee Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "05193734-a859-49c4-af8a-ba2899dfd2da",
+            "name": "Rossi",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "056451c5-da29-4543-a082-f268379a477c",
+            "name": "Skull Hooker",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0602aa17-9e93-4e29-ab5d-7b3390d708c8",
+            "name": "CAMCON",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "060aba91-0b69-49e3-a503-eb8783fba7aa",
+            "name": "Black Aces Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0622d074-79d9-4f66-a326-15f98b57a468",
+            "name": "Pro-Shot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "06510414-7e2e-4f1a-bf67-99f3fdbd04a1",
+            "name": "Advanced Armament Corp",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "065b8ba9-335e-4be6-9ff2-ad1010ac190e",
+            "name": "Century",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "06889fca-0286-4e75-8538-43a752f758f1",
+            "name": "DDT",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "06e99230-c3c5-400e-989b-88d6d9bc9611",
+            "name": "Boyt",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "06fbfefd-1412-4415-90bd-5337535e0ec1",
+            "name": "PPU",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0714c39c-c5c3-43b3-b7ec-439e272bfb33",
+            "name": "Blue Line Solutions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "073d5afe-96fe-4fc4-848a-688c990a0730",
+            "name": "Landor Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "08624531-fd7d-466d-83c6-c49529fa5d60",
+            "name": "Vapor Trail",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "090481a6-8ca8-402c-9695-e0cc1f3b55e6",
+            "name": "Cross Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "092a3881-5de5-49ac-baf0-e38fd82828c0",
+            "name": "Franklin Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0968c86f-021a-4a23-b2da-dd0411fb9312",
+            "name": "Anschutz",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0a7e104e-713a-4ccb-9029-5a83d0ff400b",
+            "name": "Uncle Bud'S Css",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0aeb6ac7-f6dc-42b8-bdaf-9c4ede24041c",
+            "name": "TPS Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0b2203f4-0b9a-4d6a-a1a5-fcfbc7e5116a",
+            "name": "KNS Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0b439965-32ef-473f-9a33-59c3ba6e3936",
+            "name": "J-Ron Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0b60e0c4-a612-41b7-bf96-7e0c23d34a81",
+            "name": "European American Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0b988e43-6796-44d6-aa39-3c2a57545502",
+            "name": "Pepperball",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0bc79b93-41f6-4c64-823d-4b8ec5eb6e06",
+            "name": "Girsan",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0c34e2d1-d116-41a4-a478-f23fc5c1cb9b",
+            "name": "Diamondback",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0ca0f119-eb4d-4113-9d1f-157484f0b76d",
+            "name": "Flambeau",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0d211382-6342-4978-bb6b-bcfb210c291a",
+            "name": "UNBRANDEDAR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0d50aca3-b35f-4df7-8f60-0e2453975996",
+            "name": "Strike Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0d8c7314-2cf8-4ee4-a360-5b60f920ad2a",
+            "name": "Ameristep/Evolved Ingenuity",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0da2bbda-2df6-46fa-8d9e-c5da2791928f",
+            "name": "HEXMAG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0e468638-2d65-4525-a3fe-16c5a899eea8",
+            "name": "Blue Force Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0e81e68f-0d1b-4c73-b05c-f419690670d2",
+            "name": "Hyperion Munitions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0e887c97-cf27-41ab-89ed-e51e420f8b44",
+            "name": "Conquest Scents",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0f15bf9f-20fa-4762-8d1c-3ff586e62136",
+            "name": "DPMS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0f544974-3b3c-436a-a83e-9095cb99d235",
+            "name": "Techna Clip",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0f7e71b9-24aa-41ed-bddd-3070e0ea47ce",
+            "name": "Del-Ton",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0fa5eefc-3e12-46e0-ba1d-940bfd04c3ff",
+            "name": "Mesa Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0ff4345c-2ad4-4bf8-8078-630dd1713196",
+            "name": "Moultrie",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "0ff61ea9-e0cd-402e-9985-065913c03cb4",
+            "name": "Zastava Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1004a0d1-2e41-4dd0-b0a4-3651d1d60fcb",
+            "name": "Chip Mccormick Custom Llc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "10084fdf-901e-44e9-96b0-699457c90a0b",
+            "name": "Williams",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1027c2d6-0016-4db2-83c0-a8a45f1a102e",
+            "name": "Garaysar",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1058450d-4c0a-4d58-a8ad-2818823b5418",
+            "name": "Camillus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "109c4d9c-2b02-4e69-9fdb-be41739bb340",
+            "name": "Global Ordnance",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "10ac1642-36db-4361-8e9d-7794237d6f9e",
+            "name": "TriggerTech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "10b19691-7d5c-4ccb-bdf0-c70a2daf38ad",
+            "name": "Rapid Force",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "10ca97be-c113-49ec-ac9d-f120b0d2da6a",
+            "name": "Accura Bullets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "10e1e294-a8bd-4314-a825-d7c285484968",
+            "name": "Leather Brothers Inc. DBA Omnipet",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "10f41d2d-8229-4434-ac72-2781ad4d950b",
+            "name": "Heckler & Koch",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "11c7ce44-fb6c-4f31-bd9b-969d24251350",
+            "name": "CBE",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1242ee63-904e-4afe-ba61-760a57a60d1d",
+            "name": "Shark Coast Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "125b4bd7-0cec-4fe8-ba13-12edf86a5cea",
+            "name": "Grey Ghost Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1273c17f-cc35-4e2e-b450-16b9f58dd483",
+            "name": "Kel-Tec",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "128a5ef0-0057-466a-b7f4-7453db68460d",
+            "name": "Trufire",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "129a8c74-ff50-4032-8cc7-9768fd77306d",
+            "name": "Radikal",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "12a00224-344d-4b69-9598-929597a45af2",
+            "name": "Phoenix Technology",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "12d3edcd-517c-4ebb-883c-62907722139d",
+            "name": "BSA Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1322d22d-d9be-4b6c-b390-22bee0df7452",
+            "name": "Bergara",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "13810678-dc67-42de-a426-8516dd9c4d24",
+            "name": "ArmsCo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1391762d-7d92-49fb-8063-683894d570e4",
+            "name": "Limbsaver",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "13c70807-830d-429c-900d-300b0ef5ba0b",
+            "name": "Viridian",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "13f3e1f6-2227-47a9-9b1d-228c9f440e0a",
+            "name": "Ar-mor",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1461360b-5246-4cc1-a6fa-05d27bbeb041",
+            "name": "Western Rivers",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "146f992f-704f-4f84-bfb7-324a762c7f7e",
+            "name": "Sport Ridge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "15192d3a-f5ec-430e-9d27-794e07d2ec9f",
+            "name": "Aimshot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1548e6b2-fb28-489e-abbd-e7f8923560e6",
+            "name": "Battle Arms Development",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1561c616-d1c0-4ff6-9e37-ef2020193842",
+            "name": "Spot Hogg",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "15637df3-e21a-4f85-93d6-cfdaa7838491",
+            "name": "Redfield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "156ca65a-bf1b-4310-a4a7-43d51fe85093",
+            "name": "ALLEYCAT",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1640de3b-8cee-45cd-9ad0-d96018cb91ab",
+            "name": "Cyclops",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "16486258-3f35-4dd1-b26f-13362b3a1012",
+            "name": "Barrett",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1699d1a4-1612-49ab-849a-0b642a645528",
+            "name": "TASER",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "16d702f2-42f2-4fb3-8697-d405d9fc67c5",
+            "name": "Concept Development Corp.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "172e6feb-1af3-4525-b87d-f3c52fbfac37",
+            "name": "PWS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "17457e68-41f1-4e85-8fd7-3048daabe9d0",
+            "name": "Firefield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "17698b25-e70e-4160-a0a2-eedf1662cb43",
+            "name": "POM Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1782ad43-a643-4793-8b94-a7b12b975360",
+            "name": "Arctic Shield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "17dacbae-7353-4a6a-8986-194e0083afbd",
+            "name": "Mayville Engineering Co./Mec",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "180675e0-dcdf-4aa4-879d-d0684281478d",
+            "name": "Diamondhead",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "18135755-6733-4be6-81bd-a187a65161bb",
+            "name": "Audere",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1841377e-cf83-4173-b69d-43d35751b1d5",
+            "name": "Steiner",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "18a9f85f-03f5-407c-a1a8-384a2a384ec1",
+            "name": "AOB",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "18bdc075-7014-4a7d-adac-e5196754b53b",
+            "name": "American Classic",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "190c4e71-95c0-43cf-9309-9d6872d33fe0",
+            "name": "Stack-On Products Co.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "191311ed-ca38-4082-bd8f-a96de913cd02",
+            "name": "Golden Rod",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "197733c9-0ac4-40ed-a41c-0ff815c67b8e",
+            "name": "AmeriGlo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "19828cb2-271a-4150-a5da-71fc6c5a8973",
+            "name": "JTS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1a3700bc-2de4-4d62-87b9-30329e587f51",
+            "name": "Speer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1a4c990e-80d9-412d-982e-e17f751e5962",
+            "name": "Stevens",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1a9c2618-3166-4a04-92c6-7fe0e45d2793",
+            "name": "ReadyWise Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1b1f3be4-078f-4c96-8d18-556de3e7ce17",
+            "name": "Command Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1b5ffa11-0f1f-4d7f-8ff6-5254de4fe999",
+            "name": "Kershaw",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1b78a666-d7a4-4bf7-bc06-91d2b5f2ba8b",
+            "name": "Standard MFG Co LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1c23dbfa-c5e9-41f7-9472-488aa3abc54b",
+            "name": "DAC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1ca165d7-122f-42a3-ba4c-fe90edda5c34",
+            "name": "Ammo Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1d05cf80-92d7-494b-a2fe-6e3bfd142f02",
+            "name": "Surelock Safe LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1d3d4cfb-f6f3-465c-8fe3-240879c023cc",
+            "name": "kYNSHOT",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1d6fc476-4f6d-46e7-9f9d-0663a0f49f49",
+            "name": "KBAR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1d7dd0bd-efe5-4cb5-a4f7-778d40a6fe0e",
+            "name": "Kick'S Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1d85f75d-bd17-47a4-869f-9bc4fab2ae6b",
+            "name": "Browning Trail Cameras",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1e32784c-518c-4d4c-8f03-f60e9943f39a",
+            "name": "Kalashnikov USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1e73eeaa-32b1-4c1b-bbf4-c6d735b75b29",
+            "name": "Henry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1ea39a6a-d000-4b01-b589-6e2590e3620d",
+            "name": "Child Guard",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1eb644d9-a35e-4a9a-92e0-1aa190cc9de9",
+            "name": "AdvenTec LLC dba Rig Em Right Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1f06a34a-f991-48e9-bf8e-01aaf3b297ee",
+            "name": "Alex Pro Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "1fbd74ec-c3b7-4a35-8ca3-fbb360605583",
+            "name": "Scentlok",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2025e7f9-b71c-4f32-9196-f74b1b47071f",
+            "name": "Pyramex",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "20a0e0b2-38ef-4b94-8099-893f8e51f91e",
+            "name": "Eastern Gun And Supply Co Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "20a5d2bf-8509-4e39-acbd-0b773812a35e",
+            "name": "TR Imports",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "20bd289e-9615-4b56-9970-19778c875c18",
+            "name": "Alpha Munitions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "20c2fdd6-7233-4c6b-ab2f-0a6537caaa83",
+            "name": "North American Rescue",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2101cb37-2522-453d-bb7b-4dbd2e407c6d",
+            "name": "Radians",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "21ee8291-2da6-4403-bfe0-bcab7b85151d",
+            "name": "T/C Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2204aa6d-a45f-4326-bac0-a8082c5a1681",
+            "name": "Honeywell Safety Products USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2240cb8c-3973-4159-b61e-fcf92a703390",
+            "name": "CruxOrd",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2299fc83-f5d3-4e17-861f-ffea7b3eb157",
+            "name": "Grace USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "230e13af-aa74-497d-a732-f7cff3055fcb",
+            "name": "Eurosports LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "23323bc4-0868-4d90-af06-e68d4bd83723",
+            "name": "Cajun Bowfishing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "23b74a03-6842-43b2-bc5e-6f3d91b03204",
+            "name": "3M PELTOR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "24267342-12bb-4c90-ade8-d8e526fc706a",
+            "name": "G-Outdoors Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "242b639f-1b7e-4643-9f57-e64139a76feb",
+            "name": "Ardisam",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "24456eaf-ad6e-44da-9e56-5c5c25c5aa29",
+            "name": "Hunter Company Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "245f2c0b-6f81-4ca7-966b-dc5bf6254867",
+            "name": "Magnus Broadheads",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "24867ac3-c359-4351-9fce-46a2564ebb43",
+            "name": "Flextone",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "25cb75c4-aa58-4618-841e-8f3ec5f6b34e",
+            "name": "GForce Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "25d7dded-574a-4079-bca3-2719d0fb67cd",
+            "name": "Ten Point",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "25e02cdb-843b-4cdd-9840-e2eda7cea46c",
+            "name": "DuraMag",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "25e484e3-fb0f-42bc-8279-70f2d2823ee3",
+            "name": "CheyTac USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2621b76e-924d-4247-ba1c-0cc64dc9c856",
+            "name": "Black Rain",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "267a4edf-2fa3-4c8f-b081-a2bc0d8ee7d8",
+            "name": "Black Tides DBA Alpine Sales CO/Accurate Mags",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "26befbc8-ec02-4eb1-a477-c5ea88f40760",
+            "name": "Woox",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "26d3a4e9-6597-4559-a8fe-ff1e03d24e34",
+            "name": "X-Vision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "26d4d217-15b8-42dd-be0f-ccb0e7c2eef4",
+            "name": "L.A.G. Tactical, Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "26e3b31d-fea4-47ea-a406-419d2051c4d5",
+            "name": "Dan Wesson",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2776163b-f9e1-433b-a99d-0b369c623216",
+            "name": "Guntec USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "27823dd7-6092-4633-820d-9d540ab70fe4",
+            "name": "Sylvan Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "288f1c20-8cb9-4ce4-a4ab-16f0a468abf5",
+            "name": "Aguila Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "28d9a11f-d76f-4007-afc3-6deed2698d21",
+            "name": "Tasmanian Tiger",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "29155b86-e9b7-4456-95b8-5a489ba9c948",
+            "name": "Troy Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2930ce04-d4f6-4a22-896c-0c6149506f5f",
+            "name": "Grasso Holdings Inc. / Tulammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "295d41a8-3277-4dd7-a2b1-e063bd4c234a",
+            "name": "Tender Corp dba Adventure Ready Brands",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2990f111-9425-4874-ba23-31ed7b2c0449",
+            "name": "Rock Ridge Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "29d04af5-f745-4128-ad0d-3e5d2427fae7",
+            "name": "Hogue Knife",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2a0d20e3-e0fa-42a2-ba24-8181cf6a90e8",
+            "name": "Arisaka Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2aa76729-f168-492d-a628-c3c1b9ce214d",
+            "name": "Rio Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2abab1d5-e78a-4cad-9d11-1c3d48d38ef4",
+            "name": "AccuSharp",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2b2d71fe-d5ac-401a-a84c-d1df4bde694a",
+            "name": "Armaspec",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2b2d99c4-d648-40bf-8bd6-1ae06d322060",
+            "name": "Tisas",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2bef64be-595c-4574-8db4-5a41632d9759",
+            "name": "SME",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2c031129-016e-4aa7-ab4c-68b01a29f8f5",
+            "name": "Shield Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2c657bc1-b8cb-4d7b-bb45-584c7cef471d",
+            "name": "Montana Decoy Co.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2d002f61-3370-46b8-8eff-9d1318d8ba2a",
+            "name": "Rivers Edge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2d2df7d3-4e05-4808-922e-82910ad77d8c",
+            "name": "Hornady",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2d5a75fe-169d-4118-a836-f0b9a791eb00",
+            "name": "Atomic",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2da1012c-2850-4457-a932-e9ffe3fa31a3",
+            "name": "Rise Armament",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2da6c54a-f202-4e20-8cf0-e1d6dbe93951",
+            "name": "Atl Arms/ Specialty Cartridge Inc DBA ACME",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2dc42afd-1b16-4d70-9390-a289ee3f5c29",
+            "name": "LBE Unlimited",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2dd27efb-da9a-4b6f-979e-938a1c399563",
+            "name": "Weatherby",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2e9b31ee-829f-4617-8f18-cf0b1b5962f7",
+            "name": "Thril",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2ecba459-8d9f-4034-a424-ccf42ee0a0d6",
+            "name": "First Samco/Fobus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2ecc4b3a-5528-4471-8894-b1810b5efd3f",
+            "name": "Crosman",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2ef74ba7-46b2-4a3a-9498-20351876701f",
+            "name": "Luth-AR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2f0e87de-d08b-4d70-86b3-8db2aff8bf9f",
+            "name": "Phase 5 Weapon Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2f365844-87e0-4032-8ce9-06219184db70",
+            "name": "Rocky Mountain Hunting Calls",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2f3c486b-7b0f-4dba-b042-35b4069012b8",
+            "name": "2nd Amendment 1791 LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2fe11e2e-c75c-4b28-8f3c-37d81eaa8085",
+            "name": "High Speed Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "2fe5f160-f890-4329-a062-32e44356463d",
+            "name": "E.L. Wood Braiding Co. Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3011c38c-0314-4561-9627-0c664afa2973",
+            "name": "Lacrosse Footwear Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "30138275-da14-4791-ab03-815fe7ecb3c5",
+            "name": "T.R.U. Ball Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3042c5c7-d9ce-4640-822b-90346947e034",
+            "name": "Browning Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3074439b-3cb2-47fe-ab90-eb98f235c6e5",
+            "name": "Tactical Superiority",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3098d691-a4e2-4b0e-a703-2cdda2204c65",
+            "name": "Shooters Ridge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3137d52f-9798-46db-8323-9fd159cc1151",
+            "name": "Stars and Stripes Defense Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "31698aae-21f6-40db-84ae-261c7c3ae9c8",
+            "name": "Browning",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3174b634-fe1b-41ed-8bae-e07fa2579359",
+            "name": "IMR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "317f90c0-113e-4c7a-9d89-099c7ea17a01",
+            "name": "Kahr Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "31fc644e-c803-47f6-b8f3-41bf6943b862",
+            "name": "Cold Steel",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "320bee04-40aa-46fc-a70f-bff889895967",
+            "name": "Sawyer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3219e63c-140d-416f-aa50-fa069fd7a2cc",
+            "name": "Hall & Johnston Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "32b812ab-d6e5-4d56-8e10-bea389c0d1f0",
+            "name": "Corbon Ammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "32d9ad9f-a585-4df2-af0a-55160a3e60bd",
+            "name": "Freedom Ordnance",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3377a386-2b3c-450b-8f35-c23963879419",
+            "name": "Lucas Oil",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3398ed5f-2ae6-4e1f-904c-3b095cb3e030",
+            "name": "GLFA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3398fce2-4eab-4fca-b4cd-ab6d9164439b",
+            "name": "Grey Ghost Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "33d3dbab-5856-4914-b6bf-eb296253907f",
+            "name": "Primos",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "34a1e90c-f85a-46b2-a403-20411b458cbd",
+            "name": "Kleen Bore",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "34bf76a6-093b-45d3-ad7f-796c022d41bd",
+            "name": "MDT",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3504c512-f63c-47e5-bb15-042ffda46965",
+            "name": "Ani-Logics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3528a3fd-c6b8-4a0d-84ba-3545ac101e38",
+            "name": "Volquartsen",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "35400d49-c44d-4d38-b412-8d376b2a9ec3",
+            "name": "Coleman",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3563125e-0687-4baf-8fa9-aa03e0d6a3ea",
+            "name": "MoJack Distributors DBA Scent Crusher",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "35ca04ea-300b-48fc-b0ef-9df1fc77408b",
+            "name": "Maxim",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "36220d32-19a3-4f7d-b4bc-59b631556aae",
+            "name": "Inglis Manufacturing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3677fd4a-95a2-48bb-82d5-22ff2fa263e1",
+            "name": "The Allen Company Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3697a148-50e8-4212-b8e1-78e0de07d75e",
+            "name": "Competition Electronics Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "36ff670e-f6f7-4143-87d7-3e0cc822eaf0",
+            "name": "Ammunition Storage Components",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3720d965-dd5f-42de-aa9b-e0ec149769c7",
+            "name": "Hoppe's",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "377a80fc-1dcc-48b2-b3f2-070b37a9041b",
+            "name": "Brigade Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "37ac7277-95fb-4d29-8197-d5d988fb2db2",
+            "name": "Rage",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "38058f24-bb45-4706-bed3-3004f846b280",
+            "name": "Military Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3826f9b5-b220-4d23-9c41-225ab6e062f9",
+            "name": "Tetra",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "38b97b55-ccdc-4cfa-8227-5b570486ff77",
+            "name": "Prometheus Group Llc/Browning Camera",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3947bcff-b605-449d-9810-ce1952137bb9",
+            "name": "Kolpin",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "395281a7-b7e2-4868-842a-25011a495b18",
+            "name": "Bolle",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3a198f0d-de71-45da-882e-2fa611fae77b",
+            "name": "Rock Island Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3a5cbf82-e8d9-4b9b-acf1-bdefd877e1f6",
+            "name": "A-Zoom",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3aeabb83-76ca-45bf-bc6a-df696d55f7d3",
+            "name": "DNZ",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3b19c735-1f65-4b1e-b95b-4b93c71732e0",
+            "name": "Morrell Targets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3b1d4a67-66ae-4695-94b8-cbad0ba36635",
+            "name": "Belom",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3b50653d-56d7-4e50-9e72-d95f2761d0b7",
+            "name": "Huskemaw Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3bd71a32-87fc-4f24-941f-d6bc719383bc",
+            "name": "Tippmann Arms Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3c30e64b-3c60-4cd6-85c4-2ccf954c71a1",
+            "name": "Battenfeld Knives",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3d08d9d4-bbf5-4b13-8f7a-9b1c30fdb01a",
+            "name": "Gunslick",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3d2d2c4e-b614-4c4e-a4c3-59e9d70292dd",
+            "name": "ZeroTech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3d3a278f-f541-4110-b8f5-97924f497753",
+            "name": "Butchs",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3d4fbc48-e791-442c-8805-0dc499712d12",
+            "name": "Chipmunk",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3d9d2cbd-30cb-4be0-bf68-f22927ed2229",
+            "name": "TangoDown",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3dfae264-63b8-4d03-a4ad-37bd564414f2",
+            "name": "Dnz Products Llc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3e41536f-4218-4767-bf7f-9a6d505e9b38",
+            "name": "Tethrd LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3e439d6b-5f92-471e-ade1-80db69a25d93",
+            "name": "Fime Group",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3e6aa9af-f676-49ac-b614-b20fb27d1c30",
+            "name": "Ghost Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3ee72cea-338f-4cea-a743-89464c32922d",
+            "name": "Galco",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3f20373e-e79d-4780-89d1-988599098178",
+            "name": "Bob Allen",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3f8d2e99-e8f4-4e1b-b22e-3836b5dca2b2",
+            "name": "Manticore Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3f94b4b2-2b8d-465c-a26b-fd9d93884b75",
+            "name": "ADCO Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "3ff07796-3db0-4cca-bd68-dfaf817fb0e3",
+            "name": "High Mountain Defense Inc dba",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "405028d0-9fbb-4f1e-9e6f-140790b2b7a0",
+            "name": "Ergo Grip",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "407c7d04-3911-44b9-a49c-5849e9559ef8",
+            "name": "HUXWRX",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "40a6c0f3-34a7-4d24-89a9-89150da997f7",
+            "name": "Higdon Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "40dd4c45-69a1-42f5-8c8d-475008f126c5",
+            "name": "Polymer80",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4124634e-a796-4ac2-9239-3e2ddce91241",
+            "name": "Ka-Bar",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4133501a-0e28-4276-94fe-8c348dc661b4",
+            "name": "Radio Systems Corporation dba Sport Dog",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "41400765-5293-40a9-b36b-e973bac474e7",
+            "name": "Patriot Sports LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "414807e5-fa5c-4e71-9bac-5354352469fd",
+            "name": "E-Lander",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "415befd7-4198-43f1-a4c2-fbfca9a8bbe3",
+            "name": "Zenith Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "417af92e-f4d3-43eb-93ae-8a298b610efb",
+            "name": "Corbon Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "418eeaf2-0851-4323-a686-f06df1e163a6",
+            "name": "iHunt",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "41974d41-f48d-40c1-8fff-23386b26be3f",
+            "name": "LB Marketing Inc DBA Police Security Flashlights",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "41ac1958-ac7c-42ed-a301-35d5a65b03b1",
+            "name": "Hunters Specialties Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "41ec3388-3d83-41f7-8386-3e7a7943addd",
+            "name": "Tuff Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "421a24fb-5f7e-4445-a043-f2322307ebf1",
+            "name": "Aero Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "42290fd5-3b3a-41ba-8c48-f93904692808",
+            "name": "Quake",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "42764330-7262-4b29-9dc3-2610f01654a3",
+            "name": "Ruger",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "427e8624-9cd4-494e-8fc8-ad2462469dcb",
+            "name": "Gairel Mfg. Co.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "427ea29a-1dfd-46b6-afda-8cae93228d42",
+            "name": "Apollo Custom",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4288cfe7-4a7a-436d-8cf9-3d35118cce94",
+            "name": "Heizer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "42a346a0-f88e-4ec7-a09f-466bd1a9c945",
+            "name": "10 Ring",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "42d1b9e4-1692-4f7b-932e-bbd717003d49",
+            "name": "Bersa",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4305e152-b614-45e7-9025-d08e41a64d02",
+            "name": "SilencerCo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "431915c2-ff50-493a-b0ca-ca1275e622c2",
+            "name": "Bravo Concealment",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4369be91-04ae-4df2-a832-e50e1b9cdcba",
+            "name": "CGS Group",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "442d8280-8598-4f9e-b6b9-b9399882538c",
+            "name": "German Precision Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4431cfc1-f835-4ed7-a950-3d6097929233",
+            "name": "Crickett",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "444bc249-ee53-469b-a2bb-c52194faa2c7",
+            "name": "Axeon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "44dc1b1e-2e7b-44d2-a4bb-8737f785bbd2",
+            "name": "Surefeed",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "454bcbcd-4564-4e43-bacb-316b75c442d2",
+            "name": "1791 Gunleather",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4568545c-0fa6-4558-be1a-8c7f823de11d",
+            "name": "GunMate",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "459e3516-867d-47d5-9204-2b6c5b15e665",
+            "name": "Beartooth",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "45e00914-0a39-4ad4-a051-c0f02d6a3482",
+            "name": "Walker's",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "46926d02-319a-4f2f-808d-53dedbe54a48",
+            "name": "Reptilia",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "46c797c5-3ca0-4f13-b62c-d8df32ab10a5",
+            "name": "LaserLyte",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4776307e-31a9-4d84-a647-0f45be738a02",
+            "name": "Outdoor Cap Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "47770960-97ee-47df-a158-9fec05694951",
+            "name": "C Products Defense Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "478a49fa-bde3-4a3d-996e-6a7db7c46e2f",
+            "name": "Leapers",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "47fe5d0f-cf47-43c9-8736-3213040c6532",
+            "name": "Axcel",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4843f910-788f-4d13-8d95-e6741f6f21e4",
+            "name": "Red Army Standard",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "487109b6-7738-4b6e-8da2-61b23b977edb",
+            "name": "Tasco",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "48b291d2-d854-45cc-bf1c-2acee477d128",
+            "name": "Antler King",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "492127a6-3e69-4b04-82f0-e8cadcc67ab5",
+            "name": "Clenzoil",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "49972604-6ef7-4db7-9f68-76701914d34d",
+            "name": "Lee",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "499eb87b-207b-4302-861e-b93878ed5650",
+            "name": "Grovtec Us Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "49a62eae-fc51-4f66-a116-af044a3c01b3",
+            "name": "Pine Ridge Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "49c4d2dc-dba6-4fb9-8531-736042bee62e",
+            "name": "Mace",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "49d2d2b4-13a0-4ad5-8da7-e5f1bdf66025",
+            "name": "MEC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4a1006dc-feec-4803-989e-4a67d1d4aa76",
+            "name": "Rosco Manufacturing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4a26b8b0-a8f4-4631-bff6-2a0e2acc364f",
+            "name": "BINO DOCK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4aa32829-38d2-4610-80df-27b757e3cc9f",
+            "name": "OPSol Texas",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4b1b47ba-68d6-496c-b73e-6b952dd0e5f4",
+            "name": "Robo Duk",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4b1c1e31-9225-417f-b2f0-22a477a14a51",
+            "name": "VULCAN",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4b30b2ac-c41a-4da3-98fb-fbef2da22001",
+            "name": "IQ Bowsight",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4b39e574-0609-4e7c-954a-982260b204f0",
+            "name": "Pioneer Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4bb617a0-2105-42b7-a33b-90cd7ef27c3f",
+            "name": "Otter Creek Labs",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4ca95987-9107-43f9-aa92-bc2303cc3e85",
+            "name": "HHA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4cac3d74-01ab-42ce-8124-a9b01139f0ea",
+            "name": "Legacy Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4caddc03-63ca-4d5c-bd43-9d57f6985656",
+            "name": "Spike's Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4cd4eb52-80a3-4762-8233-9aa0d771506b",
+            "name": "Comp-Tac",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4d112719-30fa-4644-951f-f9753b41f237",
+            "name": "Predator Tactics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4d1d9bdc-33b4-40eb-a9da-5171ddc730e9",
+            "name": "Sarge Knives",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4d74f675-f610-4035-8bee-3fef39efb362",
+            "name": "PSP Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4d990028-7735-4933-910a-5d0ef94176a0",
+            "name": "ALPS Brands",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4e0d5769-77e2-4f4d-ade5-1e6cd2c0afd3",
+            "name": "Metalform",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4e5aa860-6d0e-44ef-9b61-f9d2d03c59fa",
+            "name": "Lancer Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4ea0d2bc-0c85-4fe2-b779-bda900dcd248",
+            "name": "Radian Weapons",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4ead43a9-409c-45c6-8a95-7d16b215d552",
+            "name": "Tikka",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4ef124da-9b2a-44c0-8f1c-faebb45aff9f",
+            "name": "AAC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4efa92ef-b1f9-4697-9d25-ea768124762a",
+            "name": "Lyman",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4f340f07-ae3b-4511-bd3f-b6c4b3d2af63",
+            "name": "Two Two Three Innovations",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4f3b1b3a-4c88-4fa7-ab62-0ebfa805d83e",
+            "name": "Christensen Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4f493234-310f-4b95-8d24-c2ff88d084b2",
+            "name": "Eliminator Spray",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "4fa34228-f24e-4cad-bdab-b9c66a9866cd",
+            "name": "Cimarron",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "501d8f95-2b24-48fe-9b27-f9c33f81ab8d",
+            "name": "ULFHEDNAR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "50a05dd5-83ae-4367-a636-be529d42fc5e",
+            "name": "Hiperfire",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "50c005ed-78ed-4075-bebb-78787a08fee6",
+            "name": "Peace Keeper",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "50dfba52-d031-4375-8645-9bb916295c5f",
+            "name": "Bug-A-Salt",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "50ee3a47-9eb9-4f82-a438-1ab9ee5b7d57",
+            "name": "Edge Works Mfg DBA G-Code Holsters",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "50f0fad6-535a-4915-8b1c-fe74500a1d03",
+            "name": "HCO Outdoor Products DBA Spartan Camera",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "50f59a21-dddf-4d55-8547-a7fbf27a016a",
+            "name": "Gun Storage Solutions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "51321a4d-301f-429f-91a6-4931fbb4a640",
+            "name": "Wise Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "515ea6da-b297-41e1-9c9a-7b68c1f19127",
+            "name": "Trijicon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "517604ed-0eb7-4948-8e30-373582d27aab",
+            "name": "RUKX Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5184bbd9-1658-4685-af31-b952516e455c",
+            "name": "Ramshot Powder",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "519edf62-58aa-40c8-87ac-00b48aac9cbe",
+            "name": "Breakthrough Clean",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "51b385dd-6478-457a-ae7f-276abcd9f166",
+            "name": "FrogLube",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "51c47533-41e2-4c95-ae42-7933bb9a6244",
+            "name": "Baschiere & Pellagri USA Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "51d37777-848a-41f8-98db-7de061e930d8",
+            "name": "Miscellaneous Accessory Items",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5208328d-49f2-458d-af52-be341911c78f",
+            "name": "Edgar Sherman Design",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "523c2f17-868e-424f-9764-c3feb7857059",
+            "name": "Schrade",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "525ccb90-4052-4f2a-b3d4-b5e3c12ec3f2",
+            "name": "Bulldog Cases",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "525f8110-ab3a-458b-97ec-a20760d9bbd4",
+            "name": "Surgeon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "530dd207-351a-4520-9469-45748412add3",
+            "name": "Snugpak",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "535d615f-c87a-4f96-8fb3-e4ae5ccd5918",
+            "name": "Primary Weapons",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "538a3fd1-755e-46b7-9465-1d15db6904fe",
+            "name": "Gsm",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "538af9fd-a221-4d6e-a708-938410d92d50",
+            "name": "GG TELECOM /SPYPOINT",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "53ae3035-248a-453c-bc3c-fd44907aaf47",
+            "name": "MTM",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "54120f0c-3a25-4d7c-a8db-d0f9bc792db0",
+            "name": "Scott Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "54400c75-d6cc-408d-bc25-06a20cddd02d",
+            "name": "GLOCK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "54b68d3b-7bbb-4bce-9aa7-b74af621ea29",
+            "name": "Pointer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "55019e58-1e76-4a21-93f7-6aa003475ccb",
+            "name": "Pietta",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "55497d48-175f-4555-b08c-ca42d840eb13",
+            "name": "Radical Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5568cd92-cb9a-417d-a471-118f8c21428e",
+            "name": "Magview",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5575eeac-511b-4a55-99f2-c136a19b873c",
+            "name": "Desert Tech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "557c8ab4-a733-428f-b529-88fa8edbfcf1",
+            "name": "Halo Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5598c5c9-16b7-4102-871e-fe155ef5aee2",
+            "name": "Weaver",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "560e6fc6-fb01-4e88-ae77-505557ab0996",
+            "name": "Hs Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5620e613-b394-48e9-8c20-fbcd832736dd",
+            "name": "CMMG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5642081d-398b-4783-9d20-088709c2674d",
+            "name": "Federal",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "566f492e-837b-425f-be65-ccf4ebbba011",
+            "name": "Ultradot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "56b6b4d8-8b8a-4d6d-a4a9-d1268a1b065b",
+            "name": "Kimber",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "56f81f19-92b8-4baf-9c39-ae55b445e320",
+            "name": "Frontier Cartridge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5729f34d-7ba0-4e6f-af35-1de5f5cbc0fc",
+            "name": "Rocky Mountain",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "57589719-4126-44d9-ae67-7dec0f1ede93",
+            "name": "Bohning",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5786cdcf-8ae4-4997-94c0-69990d4d5ac0",
+            "name": "Keng's",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "57b7b072-5bbf-4690-b0b9-0c1575ade960",
+            "name": "MasterPiece Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5829628c-5e5b-4330-bf84-6158445e1ba7",
+            "name": "CSS Distributors Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5838f185-4990-4d6d-ac11-3a002671cb5e",
+            "name": "Ergo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "58436b02-4edf-483c-8cd5-c2d396a07850",
+            "name": "GrovTec",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5859d584-86d8-4d3e-ac83-9e1574667ba5",
+            "name": "NAA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "58a8b775-ee6f-4c99-98ea-92581258c2dd",
+            "name": "Angstadt Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "58d74d49-a72f-4fe2-9d26-ed6c6ec9fd68",
+            "name": "Eagle Imports",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "58ec4c8b-d818-4085-9431-2c9a4f842443",
+            "name": "Sack-Up",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "595200b5-c140-41d0-8787-b1e0be2cbcc6",
+            "name": "CZ",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "599da89f-c238-455c-877a-300f4fa04665",
+            "name": "Wise Foods",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "59a5076b-e427-480c-9dfa-2e269f844f2b",
+            "name": "Cutting Edge Bullets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5a4185be-7c4d-4924-8dbf-f502718c0802",
+            "name": "Marksman",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5a8881ba-0c94-4096-9f2d-bd9bcebb2347",
+            "name": "Hunter Safety System",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5aea808f-67d7-4673-b280-78573e163410",
+            "name": "Falcon Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5b2cfa89-0315-44d7-863e-92cfe5069a27",
+            "name": "X Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5b4fb93b-2098-4279-93b6-c6cc2a2188fd",
+            "name": "Fiocchi",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5bbfa1c7-24e7-4048-9672-7a7ac5609cff",
+            "name": "SKB",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5c19d078-4f45-417a-8768-1bf0621b468c",
+            "name": "Athlon Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5c239f3a-d9e8-496e-a2ed-88f1fc5447c3",
+            "name": "Pittman Game Calls",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5ca8c1e7-b9ec-45b8-94a0-88dff2f39914",
+            "name": "Traditions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5ca9ae83-23e9-4866-bb7a-8041a2adea73",
+            "name": "Phoenix Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5cb31585-2b1f-4da4-9832-7f5e469f30df",
+            "name": "Mr. Heater",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5d56f3d6-474a-48bb-88ea-e397402f21ed",
+            "name": "Barnes Bullets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5d74b960-33d3-426c-afc0-07de2c5b1734",
+            "name": "Sabatti",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5da21b01-be3b-420e-b3e3-8055ce451259",
+            "name": "Defense Technology Corp.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5da5bc7a-c20d-4741-9214-cf11b9fe9213",
+            "name": "Strike",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5e0b8abc-64dd-498b-b1a3-e088942c80de",
+            "name": "Keystone Sporting Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5e2a03fd-d3b5-4bda-8f54-9f5fc99e42e1",
+            "name": "Tagua",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5e40b16f-5bd8-41bc-a437-89dfabbb739f",
+            "name": "TacStar",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5e4e809d-e48c-4236-b6c3-3a32a4803dab",
+            "name": "Gear Head Works",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5eac01c3-0629-48f9-a18d-6e3a796ac81f",
+            "name": "New Archery Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5eb4d82e-d240-43f1-a44d-1abf69e550a1",
+            "name": "Frost Cutlery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5ef307a7-6fd7-4ab2-bf51-408c309fdc3b",
+            "name": "Carlson Choke Tubes",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5f388d36-90aa-4890-81c6-efae8be553f1",
+            "name": "Champion Traps & Targets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5f5b24b6-1cec-439a-93ec-8d416f83808c",
+            "name": "Advance Warrior Solutions LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "5fda4761-3965-4ec1-9f93-16b2b0062bef",
+            "name": "Alien Gear Holsters",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6032a300-5438-45f5-ad4d-d45b897b4927",
+            "name": "Hooyman",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "607ac254-6805-42ab-a18c-d3b3b8c51657",
+            "name": "QAD",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "610a8a34-003f-408f-96f3-596036123faa",
+            "name": "American Cowboy Ammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6125b48e-1849-4cdd-a16c-27e0d947569c",
+            "name": "Nockturnal",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6168de7c-5397-42a9-82f5-958b21743c1e",
+            "name": "TNW Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "617c3747-7fba-47c9-92c5-8bf978771194",
+            "name": "Hamskea",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6189ae86-fce5-43c8-8a3e-709331742d15",
+            "name": "Scentcrusher",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "625ec132-b04c-42c1-8307-a6f847fd2299",
+            "name": "Templar Knife",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "63026758-d896-478c-891d-ae05e5c3f314",
+            "name": "TacMed Solutions DBA Stealth Operator",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6317ab38-9051-4115-adfe-c303cc969f80",
+            "name": "Anderson",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "632fb6ad-b059-4df0-8b58-d719be6da6dc",
+            "name": "Berger Bullets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6378c96b-9bef-46f1-ac9d-2f6f5b2cfc45",
+            "name": "OSS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6394e654-74da-4063-9eca-de11a08c187a",
+            "name": "Adams Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "63c64b32-aef5-4d06-a648-9e7e07ae018a",
+            "name": "Brigade MFG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6423ce88-b501-4d56-93e6-c63431789dda",
+            "name": "Zac Brown's Southern Grind",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "643b6e2f-f22c-4768-a96e-538cf76c4f9a",
+            "name": "Vertx",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "64b1b3d3-0c58-4f56-9ca2-32ebdbe804d1",
+            "name": "Simmons",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "64ba2c57-a461-4917-91f5-8cb6f3ae7f5f",
+            "name": "Benjamin",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6505a446-aa11-486d-9410-b4de8f847624",
+            "name": "Flying Arrow Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "65163ca5-8f2b-452b-882d-105847f7f7b9",
+            "name": "Brenneke",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "652124e9-f09e-402e-9202-2c2706683680",
+            "name": "Pulsar",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "65389858-1f42-4eea-bf19-0257344a73f6",
+            "name": "WMD",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "657c1f74-148a-4e4a-9117-9cd348016da6",
+            "name": "Arsenal",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6594492a-c21f-4c47-b1c6-9a37d2d4a0f2",
+            "name": "Birchwood Casey",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "65d4997c-acf7-4725-819a-5bafa20482ad",
+            "name": "AB Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "65f62911-7776-48d9-8724-3e632220993b",
+            "name": "Blackpowder Products Inc-Quake",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "65fcc27a-4b1d-4d32-9ce3-c5bcac3e6ee6",
+            "name": "JEBS Choke Tubes Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "662a51e7-bfd8-4344-a097-c9ba7fcbf436",
+            "name": "Slick Trick",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "66ac915e-2cc4-472e-a578-03e1416399c7",
+            "name": "Ten X Ring",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "66d2c58e-7c84-4fab-a0cb-d07b4ae58c3f",
+            "name": "Jurassic Rock",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "66d2e334-cef1-4c0d-b28a-7ddf354c1849",
+            "name": "SK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6753fc9e-0b49-454a-a445-fa713c973150",
+            "name": "Dark Mountain Arms LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "67be922f-2ab9-457a-80c1-5dbbb789acbf",
+            "name": "Pitbull",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "685758ce-5180-49bd-aa26-8cbad13f2e3e",
+            "name": "CAA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "68cbede4-00f5-4803-9d37-fc9b753b83f7",
+            "name": "The Outdoor Connection",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "68dba940-0cf4-40a1-bc78-96824160f169",
+            "name": "Agency Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "68dfc5b0-6ffa-41cd-a32b-bffdc09d2093",
+            "name": "RCBS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "69132471-44db-4788-92ed-5b5a37c3892d",
+            "name": "TRZ Trading Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6933430f-531d-4161-819f-a3143cf1ce34",
+            "name": "Red Rock Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "69418997-0836-4a1d-a9a4-e06979182d12",
+            "name": "Summit",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6987f0e6-f18f-4674-b33b-0af26c256459",
+            "name": "RWC Group LLC - dba Kalashinkov USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6a794dee-5b36-48bd-85d6-c9082fb757af",
+            "name": "Camp Chef",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6aa12bc0-2b88-40ad-be6b-ca8e525e3a11",
+            "name": "Warne Manufacturing Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6aa53c7c-607e-44a9-9592-9d357d8c3832",
+            "name": "Eagle Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6aac2041-8cf5-4b8c-9e4d-8484d6756f77",
+            "name": "True Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6aee1de9-67fe-415d-b3b4-f27c35a75c26",
+            "name": "Accurate Powders",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6b411d97-d3c0-46cf-9745-0dc6bd64df30",
+            "name": "Gemtech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6b42cbf4-f15c-49c1-8fbe-effa392ce93a",
+            "name": "Leupold",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6b6c056a-36ae-4224-808f-9d869c6d5e79",
+            "name": "Talon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6b7b1aa9-489c-4aea-a64e-e882484742e3",
+            "name": "Guard Dog",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6b872775-c36a-4ac6-bb21-fcfdd4cdebc4",
+            "name": "Buck Wear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6bf9d863-6384-4e4b-b839-06264ac52f31",
+            "name": "ATN",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6c17e05e-9682-4eb4-be38-4a29733778a7",
+            "name": "Blue Line Global",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6c356ccf-0778-4f19-9031-8b929b00a2af",
+            "name": "Hi-Viz",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6c3cf7a8-5ffe-4381-a596-238eb419798d",
+            "name": "Nexbelt",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6cd52804-9ea9-4c64-b7fd-16badddf87e0",
+            "name": "UTG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6d16efd1-4ec1-4967-83c4-60b70a47bd16",
+            "name": "Silver Shadow",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6d251345-20ea-4d95-a7af-679aa02c3d33",
+            "name": "WATCHTOWER Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6d362ee1-083d-40c8-bdc3-7e421f9c7c94",
+            "name": "Konus Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6d36313b-6eab-4653-b645-ba715eb2a91d",
+            "name": "Sharps Bros.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6d6b388d-a84e-48e8-9c3e-06e71c1acefa",
+            "name": "XS Sights",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6d8749c2-1f91-45c5-ad5d-3a4438613145",
+            "name": "Non Typical Inc./Cuddeback",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6dc7172f-5895-4bc0-9297-6296292d2f51",
+            "name": "Old Timer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6e13bc10-ad82-43a4-9e59-ecb0d3f34a26",
+            "name": "Master Lock",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6e13d03b-e413-4482-b2b8-38f20de7f3db",
+            "name": "Kestrel",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6e4bb1a2-8af0-4514-a4f9-edd03d45b956",
+            "name": "ACE",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6e734091-f572-4773-8faf-54c891eb843d",
+            "name": "Derya",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6e9da1fe-25bb-416c-abbd-bf2b7c723a89",
+            "name": "F.A.B. Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6f05c894-5ba9-4a8b-be64-655f2a9262e6",
+            "name": "Ballistic Advantage",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6f195e89-386a-4ed0-bd4c-23d756dcd759",
+            "name": "Absolute Outdoor Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "6ff20b9f-b3aa-48cb-9eb7-10310f0f419f",
+            "name": "Tipton",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "707ae582-d641-479c-ba7e-5f2654d7d59c",
+            "name": "B&T",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "70b810e6-42c1-4f5a-bf62-e9651fe6b5db",
+            "name": "Armasight",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "70dc5460-ca80-44b6-a5c8-76e7a476081f",
+            "name": "MagPod",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "70e48cf0-0a99-41ac-8098-ccda505eea32",
+            "name": "Taurus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "713413f3-187e-4318-93d2-38a765bff2b4",
+            "name": "Thordsen Customs",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "714cca25-783b-473d-8e46-5966b9c70c47",
+            "name": "Southern Bloomer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "719a1f5a-bce4-4ef2-94ff-112262e14195",
+            "name": "Tac Vanes",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "71f35326-9793-44fc-88d1-c5455ea31d7f",
+            "name": "Carbon Express",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7202850d-1e3e-4819-8d16-e94c107694bc",
+            "name": "CMC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7235981d-6b7e-4269-ac1a-cfcf00461ca0",
+            "name": "Tru-Spec Global",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "723b5464-95bc-4938-9c75-dbe1b4b1a92b",
+            "name": "ADCO",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7278c808-a082-4a79-a2dd-bc3012f90f99",
+            "name": "Mountain Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "728eb866-b9ae-40d5-8dd9-db54a3c0285d",
+            "name": "GPS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "72a90046-26aa-44c8-bc57-3f88d51cac8c",
+            "name": "STERN DEFENSE",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "738ac60b-0119-4e83-ac9f-00404fe9b414",
+            "name": "Tannerite",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "741eeb6b-d91e-4100-9cd8-f81d47b6c7e9",
+            "name": "C&H Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "742ace1e-cad3-41db-9629-443ab37ac671",
+            "name": "ATI",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "744fdb63-4d17-46dd-9c22-56537f5ca718",
+            "name": "GG&G, Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "746a55b9-20d1-43d6-9caf-dbf760fef0d6",
+            "name": "Stealth Cam",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "74ac2325-014b-4679-8fb7-5f9e159428ea",
+            "name": "EAA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "74fe825a-f430-4436-975e-e06bf3c53294",
+            "name": "FK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7510f508-96cd-4cf1-bcfc-e556f645619c",
+            "name": "AGM Global Vision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "752f3864-7e0d-4374-ab3e-7663f52fe0e3",
+            "name": "Sturm Ruger & Co",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "75513b5a-f265-40c1-8712-324003f27e20",
+            "name": "Silvana Usa",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7565915e-c53c-4433-83b1-4952c7cb37dd",
+            "name": "Colt",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7597995a-fde5-401d-a7b1-b40b766a827f",
+            "name": "Impact Weapons Components",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7638d156-3a2a-43ca-a5c9-70de1613121d",
+            "name": "Umarex",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "764f16f6-3dd1-4249-ad67-8f7a8b3081f8",
+            "name": "SRM Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "76c8899f-fd33-4b3f-9b2d-1b20a86eb513",
+            "name": "LEM Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "76ca0aaf-251e-4580-b05e-4b318f9e4477",
+            "name": "Magpul",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "777e993b-cda5-4538-a4bc-b4fd8c2e9f02",
+            "name": "Raven Concealment Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "77d38cec-7c7b-45fd-89b9-9e59da5cca2d",
+            "name": "Barska",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7804f7f3-d57e-444d-85e8-0b63c5f9f56c",
+            "name": "Shooter's World",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "789d7e9e-2cb5-440a-947f-8cda1fdfb367",
+            "name": "Dead Down Wind DBA Arcus Hunting",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "78ca811b-ec68-48d0-9cfc-d1a1d2305d54",
+            "name": "FiteLite",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "790e10ef-298c-46b1-8e97-bd8803751b24",
+            "name": "Titan 3D",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "79412114-54ab-4389-81b2-710d49a2f1f6",
+            "name": "X-GRIP",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "798a57c1-cf09-470f-8c96-49594d8220af",
+            "name": "Magnus Bullet Co.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "79b8a2c8-cc82-4c3b-9d29-2dc494f3888f",
+            "name": "Versacarry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7a1047c1-299f-42dd-9eb3-626446f1b765",
+            "name": "Hatch",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7a2ad4e2-bd63-432d-8452-1e6c8ca39890",
+            "name": "Smith and Wesson",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7a3e16a1-fada-41a0-bfda-f7131b8d4795",
+            "name": "Reapr",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7a43b635-5582-47e7-bc62-e2189f51074b",
+            "name": "MIRA Safety",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7a7b4c78-5a4a-48a8-8004-4d13d45e0794",
+            "name": "Magnum Research",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7a93da7f-9e8c-4400-a0d7-79c617b68750",
+            "name": "AMS Bowfishing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7ae70180-06c0-418e-bad1-05f5eebb3a78",
+            "name": "Aim Sports",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7af79dcd-af2a-4223-b007-ac3f64e2c3d3",
+            "name": "Forster Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7b5475a4-3e79-433b-bced-d82292e2e5bc",
+            "name": "HOT HANDS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7b66b1e8-f5b6-44f8-9a06-07b486cabff6",
+            "name": "Sterling",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7b76b94a-9c96-4fd5-9729-3c1072769d47",
+            "name": "Lone Wolf Distributors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7b9124f9-e70f-4df2-93f1-04916f76ce86",
+            "name": "Springfield Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7bc3f935-1451-497d-891c-6d66a5468134",
+            "name": "Exothermic Technologies",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7bd42690-8cec-426e-acee-d0d1c3ef3677",
+            "name": "Sig",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7bdbdbd8-c111-418d-a52a-a2b6ca2fd9c4",
+            "name": "Tinks",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7be2f859-9575-4f88-b0c3-333e75102591",
+            "name": "US PeaceKeeper",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7cbd1164-1cbd-4a34-81ff-1b58c8060744",
+            "name": "Cole-TAC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7cf70b82-c71f-44e0-9aae-76286bc6ff5c",
+            "name": "Advantage Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7d505f8d-7c26-48f8-b1ce-25a99eeb43ee",
+            "name": "Stealth Operator",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7d72f431-6a1d-4dda-ab9c-f614abc9a5c5",
+            "name": "TRUGLO",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7d90e7f3-1552-4273-9a40-e434651815c8",
+            "name": "Mark 7",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7dd21009-5929-4013-b714-2ac6791d8e81",
+            "name": "Aquamira",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7e09d965-0518-40a0-ae81-1abcff409cb4",
+            "name": "Nine Line Apparel",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7e350fe2-d98c-405e-953c-ccd65fc6e379",
+            "name": "BUBBA BLADE",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7e71798b-a095-4f1c-b323-e12a53da205f",
+            "name": "Kick-EEZ",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7e920a93-251a-4c6a-a167-89c7ccca1660",
+            "name": "Buck Bomb",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7ec31faa-a3df-4acc-8871-2ef943d4681c",
+            "name": "Outers",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7f3951c7-1bdf-461f-8c91-7dc89983ea00",
+            "name": "Haven Technologies Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7fe62820-179e-4b6a-8655-becfdffaba04",
+            "name": "HKS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "7ff9ab9b-f6f2-4dae-9b3c-f653974838f1",
+            "name": "FLIR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "80062615-2c63-44f7-a77c-b3dc22738b6d",
+            "name": "SILVER CREEK BULLET COMPANY",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "800f3b50-df1e-43e4-8cf3-5b765940374a",
+            "name": "Impala Plus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "801998e4-9acb-400e-9f7c-5b0cb116a603",
+            "name": "Nightstick",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "80284a01-a71d-4682-b26a-cb45dc8d97cd",
+            "name": "HOWA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "805f2f05-f4ab-4008-ae28-fe8693977cd0",
+            "name": "Ultimate Survival Technologies",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "806e2771-ff3d-461b-8824-26f83d67f086",
+            "name": "Gamo USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "807a4768-133f-44b7-9c12-0e6549c886a8",
+            "name": "Spikes",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "808d6be6-cc63-4a40-a278-1b8ee90b645b",
+            "name": "GunVault",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "80ca51e0-7b75-4248-a63d-997cd8e7eb27",
+            "name": "Kent Cartridge America",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "80d024b0-db0f-45a5-b482-ddb339a056b9",
+            "name": "Environ Metal Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "81d1de45-99eb-4e90-89ef-c8f3d1072821",
+            "name": "Windham Weaponry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "82052482-f843-4bc9-ae87-7c5bd04330cf",
+            "name": "Radical Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "826bb5dc-eba0-41d3-8b2e-54c78680fa93",
+            "name": "Chaos Gear Supply",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "82bc997a-4d27-439e-8910-1582bf98e9a6",
+            "name": "Outdoor Connection",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "83055b09-cccd-4cb9-99f7-0fb1b0c682c0",
+            "name": "Noveske",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8315d4d7-927a-4872-83a6-7cf343e2df44",
+            "name": "Tornado Personal Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "83db40f4-9b27-4ed9-81c5-2699f1fcd897",
+            "name": "San Tan Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "855b46e5-f711-4b26-9df7-5f6e7753d5cc",
+            "name": "Caldwell",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8579b63c-b7fa-4f93-8885-968d9f499f9c",
+            "name": "B-Square",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "85dbedd6-a215-4a68-bfa8-9bbbc3ad7bfc",
+            "name": "Gold Tip",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "85eeefaf-d2d0-4885-800e-2d9a474bcdf9",
+            "name": "Doublestar Corp.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "863f91f9-572e-4821-96bd-6c5cfa77ccd7",
+            "name": "STV Technology",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "86603c62-807f-4da8-b600-d86a6f35cac3",
+            "name": "Frogg Toggs",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "86ec75ea-fc23-4db8-b8d0-6c7b6c7c175c",
+            "name": "Sons of Liberty Gun Works",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "874c1b4f-83b6-498f-8d5d-035fd5abfebc",
+            "name": "Beeman",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "880c0242-2db6-44e7-bf8f-d36b8a017f47",
+            "name": "Viper Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8811299e-e73e-403f-8f63-cd3af786232f",
+            "name": "Raptor Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "88645169-39a0-48e5-87ea-5d25b363d19a",
+            "name": "The Bohning Co. Ltd",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "887a2833-50e8-4a38-8c5a-26b20f0e4d09",
+            "name": "Anderson Manufacturing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "88b3765d-8afa-4768-993d-4cc31d0b97e3",
+            "name": "Accu-Tac",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "88dd08c6-45a4-4d08-ae9d-16ed075c405d",
+            "name": "XM42",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "89f464bc-088a-4c3b-be14-4c6b6c36e801",
+            "name": "Master Cutlery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8a26b2e7-05b1-4099-9175-74625ff22c4b",
+            "name": "Full Forge Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8a4cb383-bd7e-42de-b4ce-ec341c8b03e6",
+            "name": "Sabre",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8ac35129-a457-45d6-a908-4887fc7bd609",
+            "name": "Alliant",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8b07b41b-4ea4-4e33-aac8-e1fa2ab9657e",
+            "name": "IWI",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8b15f369-c126-438d-98e0-67afbeb909c3",
+            "name": "Birchwood Laboratories",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8b1f6853-886b-48db-b40e-890894051056",
+            "name": "Pearce Grip",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8b529a04-1d0f-4d61-8717-aaf586182a6f",
+            "name": "Haydel's Game Calls",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8b59cf90-d35c-472c-82e0-c171f6b9d113",
+            "name": "D-Lead",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8ba2497e-a45c-4052-a6a4-4aed066a1549",
+            "name": "JE Machine Tech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8c3ce273-aef5-4747-af5a-c0c14fe7ffb2",
+            "name": "ProMag",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8c402c59-20a9-4942-821c-b28448088990",
+            "name": "F5 MFG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8c846704-a7dd-4579-a57f-cd22006aabb1",
+            "name": "Standard Manufacturing Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8cb6afdb-66fd-4beb-bd9c-d999f93c3a61",
+            "name": "M&M Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8cf37804-2986-438f-89a9-12dac0568334",
+            "name": "Mossy Oak Apparel Company/Sale",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8cfff29b-ad57-42b1-b3e1-4aafc465b64c",
+            "name": "CobraTec Knives",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8d540fef-5055-4199-9199-9b9026b4ab77",
+            "name": "Swab-Its",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8d64ffd5-7365-461f-90cb-e2ff53ea1dbd",
+            "name": "Max Ops",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8e17962c-72bb-4644-83c7-ecb866bc9c75",
+            "name": "BoreSnake",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8e3e4f8c-fe92-49ad-bb06-02e2eccbb361",
+            "name": "Glaser",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8e8b8196-9138-4cc0-9096-4d04ff63f06c",
+            "name": "Dickinson",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8eaf259b-8ceb-4c3b-8158-9ed09edfd555",
+            "name": "MPA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8ebccc0d-1375-471e-9a52-3f6cce922ed2",
+            "name": "AGM",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8f5873c0-e7be-4e0e-889c-6bd2aa6f20ff",
+            "name": "Champion Targets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8f6956a0-a872-427d-8e8c-931a8b194bc8",
+            "name": "Alexander Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8f993170-5375-489c-a92f-55fbff770600",
+            "name": "Savage",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8fa3714f-774d-499e-8fec-b701bf5bc78d",
+            "name": "Pachmayr",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8fb26ae0-b3f9-4473-96e4-74af5bfe09c8",
+            "name": "TekMat",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "8fec230d-245e-4c88-8c65-1ed7e4d4ba7a",
+            "name": "TXAT - DBA Aguila Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "900efa72-53b5-489a-b95b-7a30e3a9fd47",
+            "name": "Wilson Combat",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "904a5fe4-dbb1-4198-b519-2b2bdb1c427f",
+            "name": "Hunting Shack DBA HSM Munitions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "90a24378-1570-430c-9ea8-5a9491bde1fe",
+            "name": "Do All Traps",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "90e77538-c2ab-4798-a98c-8d4d6e0729b1",
+            "name": "Bushnell",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "90ff9824-c84f-4519-a38a-b906eded77a5",
+            "name": "Estate",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "914faaec-3aca-4056-ac31-a11fcd8e1dc0",
+            "name": "Cass Creek",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "91cad04d-ce57-4cad-8871-c15d0dc7900b",
+            "name": "Huntwise dba MOJO Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "92063902-aa6f-4d7c-b398-98187bacc088",
+            "name": "PELTOR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "922df027-eccd-4ae7-a174-38b92b1fe916",
+            "name": "Geissele Automatics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "927f85d1-9d1f-43f4-8d36-fecf02f0b6a9",
+            "name": "Advanced Tactical Firearms Int'l Corp.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "92f2c840-80bf-46a9-a62d-5f15a0cab6e2",
+            "name": "Altus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "93084e8a-9100-4e86-a5dd-a1fbc18b6843",
+            "name": "Griffin Armament",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "942a1761-1a0e-4751-9880-6e117e0c7db5",
+            "name": "Marlin",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "94384dac-b06d-4a83-9204-6836c6818687",
+            "name": "Atsko",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "943db04c-9681-4bf7-972a-0a465c64385a",
+            "name": "Zaffiri Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "94479308-eed6-4888-8549-916196e11d1f",
+            "name": "UTAS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "94646021-9307-4911-8863-3663e5c3e4a2",
+            "name": "Dupont - IMR Powder",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "946daa77-fb77-4262-9b50-a35b8eeeb2bf",
+            "name": "US Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "94e0b7d2-29fe-4a8f-baf4-66bf834856c3",
+            "name": "Italian Firearms Group",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "951f5619-79c6-46d3-8307-9288d065ef08",
+            "name": "Hatsan USA / Escort Shotguns",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9522469c-63b6-4baf-9d2c-07d27962ccdf",
+            "name": "Scopecoat",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "952b114e-8a64-4212-be82-fa3a5b8b36a0",
+            "name": "Langdon Tactical Technology",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9569749d-3b65-42c8-a754-ac05c2d63ab6",
+            "name": "Sheffield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "956a52ad-c5fe-4370-b2c9-3914797de46f",
+            "name": "Crow Shooting Supply",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "957ed884-e9f7-4c06-bd94-093bc3b54c70",
+            "name": "Prvi Partizan",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "95d9b4d7-5121-4504-b778-061364c3fa67",
+            "name": "Seal 1",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "95e9c120-d00b-457b-a075-77d43ab25ceb",
+            "name": "Charles Daly",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "96242190-39e0-4ffe-8a46-86ccedba7d7b",
+            "name": "ASC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "96912d19-f405-47da-94bc-4d160ac2f199",
+            "name": "Legacy Sports International",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9730f7bf-932f-4490-8ae6-3fa866307b44",
+            "name": "PS Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "97674929-93ef-4345-8fbb-9e337f9849e9",
+            "name": "Mako",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "97a02f0c-5cf4-437b-9022-fd35d01764bf",
+            "name": "Alpha Foxtrot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "97f6eacc-dc62-42bb-9daa-b2dfefb3c4bb",
+            "name": "Aguila",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9848f990-74f9-479c-a087-268f573c8ff6",
+            "name": "Evolution Gun Works",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9864bdcf-f9a3-4392-af8e-02456d463f56",
+            "name": "Speer Ammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "988aa41e-cd0e-4adf-8e16-7dec20f42ac6",
+            "name": "Ravenwood International",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9932acd6-7219-4a6b-a883-c8cd9add653d",
+            "name": "Barnaul Ammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "99c5f5f2-c9a7-4911-ae37-44f09de89d63",
+            "name": "Uct Coatings Inc. Fail Zero",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "99edd165-bd6b-4af7-a598-d6818fcd394a",
+            "name": "EMF",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9a4933dd-01d0-4a46-990f-e978cd9aad6b",
+            "name": "Elite Tactical Systems Group",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9a65f1d0-b32b-4ea4-b456-375220bf2dcd",
+            "name": "Carlson'S Choke Tubes LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9a9b55f3-b739-455e-8cc9-dccbde11db82",
+            "name": "Haydels",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9aa87cbc-0d03-4a89-9ba1-2658010efd1c",
+            "name": "Walther",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9aa890cb-79cd-4ee1-8c0e-763b264e8c73",
+            "name": "Rival Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9b0942e3-ab34-453f-95a1-0308825a5dba",
+            "name": "Sierra",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9b174d67-d559-4590-b5c8-d0359cd2af1d",
+            "name": "Tapco",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9b4b22ea-dac9-42fe-8db9-91b70529e67c",
+            "name": "Trius",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9c5f88d7-5b53-4028-baf4-7ced52015956",
+            "name": "NovX Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9d4e2da0-204f-4bda-b1fb-7703fbe7298b",
+            "name": "Black Spider LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9d96d604-384d-47b3-9e0b-2ac1e19dbb48",
+            "name": "Boyt Harness Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9d989dd5-da5a-4d63-a259-ac45d3f73fa3",
+            "name": "Burris",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9e2eecfc-ef54-4dd0-bc3e-f86b86438018",
+            "name": "Streamlight",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9e53317d-2f9e-4d83-a456-ecc44f1acc31",
+            "name": "Lapua",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9e945175-58f3-4a87-a4a7-683b4e4a98b0",
+            "name": "Sims Vibration Laboratories",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9e98905d-919f-4ad6-89fd-cd824a622748",
+            "name": "Pelican",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9e9d4181-7266-4bdf-85e2-c5cc115c072d",
+            "name": "Butler Creek",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9eb81bf7-11ee-4e09-89f2-72002ba3f5fb",
+            "name": "Wildlife Research",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9f3dc30a-f951-441d-9a42-b8cbccc1c757",
+            "name": "INFORCE",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9f7857dc-1de0-4e93-8603-97e1bca03f23",
+            "name": "KOBAYASHI Consumer Products LLC dba Heatmax Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9fa3f610-8324-49f9-8024-0e8129dc32c1",
+            "name": "Smith's Consumer Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9fa8a727-9bde-400c-a675-fa22dc1b2a3b",
+            "name": "C-Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9fb635a5-21fe-4ae9-9243-ba8ab8c2ec7a",
+            "name": "3M/Peltor",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9fbc5934-5090-4665-9ce3-be0db74c279b",
+            "name": "Real Avid",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "9feb89b2-59c4-4619-8453-3005b10b238b",
+            "name": "G2 Research",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a0123178-1281-4cca-97c1-0b83e122e362",
+            "name": "Apex Tactical Specialties",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a0380e84-d873-423e-8c6d-73aa32192fc6",
+            "name": "EOTech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a0b83941-47db-494c-8001-b388fd272ac5",
+            "name": "Otis Technology",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a0f05973-78e7-4782-b7fb-712494eb58ed",
+            "name": "GSG German Sports Guns",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a1476651-9209-4fca-81d2-686936da4b46",
+            "name": "Kano Laboratories Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a1af22c6-faab-4f3d-a8a8-f42d58044e19",
+            "name": "Hawk",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a1baba51-a26a-4602-b6b6-cbac419c5a53",
+            "name": "SAR Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a1ea4fb4-5c67-48be-a21c-799a6dadcb83",
+            "name": "Marolina DBA HUK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a223e44b-acd0-4be3-9c88-eed576f97743",
+            "name": "Mag Storage Solutions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a23b628b-3e6d-44c2-bf2e-c5236831c60a",
+            "name": "2A Armament",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a2499347-f0db-48dc-b9c1-de058878e72f",
+            "name": "Top Brass Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a25338aa-fa8c-4579-b590-faef6cfe1ece",
+            "name": "Odin Works",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a2745652-af26-4831-a6ac-9cd4c88894ce",
+            "name": "OA Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a2e0c37d-0108-4f26-8aa2-a543b07da2ca",
+            "name": "TORKMAG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a317e870-0361-4ba7-b27f-efeb040406bd",
+            "name": "Montana X-Treme",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a3a63961-b353-4406-bdaf-61bd2aaf93eb",
+            "name": "Sightmark",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a3d86553-c12a-45f2-8cc1-afa16ecb13a0",
+            "name": "Tactaload L.L.C.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a4093c17-142f-4ff7-b703-b4006f73133c",
+            "name": "Green Mountain",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a4c09203-2395-4a48-9f5a-471534829d46",
+            "name": "Ballistol",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a4d595fc-1f02-4321-b66a-54819e7fda95",
+            "name": "Lumenok",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a4e645c6-60b1-479d-925b-a7d5b98013bb",
+            "name": "DKG Trading",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a4f3ae78-4886-4960-9036-ed821e28ca46",
+            "name": "Bowden Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a51d06fe-e979-4af4-9dce-df2cb5bc7c60",
+            "name": "Backup Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a5582f0f-afa7-4bc9-b1d9-05ff90d3752a",
+            "name": "Safariland",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a58400e1-46a7-4ff5-b238-97a0b61b9cbe",
+            "name": "Hardigg Storm Case",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a5f47cf3-0857-470e-92ab-40b42c6b168c",
+            "name": "Covert Cameras",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a6698e2b-f09f-41ad-b588-d4c5d9e032a0",
+            "name": "SZCO Rite Edge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a6b8e694-3fb2-4f54-99fb-05bcb5d75020",
+            "name": "Cerus Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a73cc7f1-9e7c-4b3a-90e3-7c2046e0a91d",
+            "name": "Trophy Taker",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a7482720-55f9-48a4-a44b-d9e9030e902f",
+            "name": "SARSILMAZ",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a77581db-5a69-4d2a-9f85-8ce01487df28",
+            "name": "Sightron",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a776e973-292e-4e99-8372-694d2dd7fa85",
+            "name": "Rugged Rare",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a78442cc-b685-47f8-8e82-b9aed6ddad16",
+            "name": "Warrior Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a7a7a92b-8341-4cbc-90b7-a36ae841896e",
+            "name": "Sellier & Bellot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a7b2ada0-5149-4ce1-8e45-b810717feb15",
+            "name": "Longshot Target Camera",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a7b9d915-6410-4314-aa2e-d5cfae12cd3f",
+            "name": "Ed Brown",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a80a0361-a80d-4f53-b238-2e9db439e99b",
+            "name": "Colt Manufacturing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a8240d52-43e1-48db-8136-ac94a44026ea",
+            "name": "Unity Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a85e7fca-70de-4913-aa13-902e2f07ab41",
+            "name": "Rifle Basix",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a8652e6e-734a-4463-a79b-9e7fd2cfb7b8",
+            "name": "Teledyne Flir Commercial Systems Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a89bdb15-1bf3-4691-9498-65b5a675d030",
+            "name": "ZRO Delta LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a8ba090a-b23b-4afd-ab2e-28977163cb6b",
+            "name": "Kriss USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a9778d31-b33a-45ea-b477-c58bb3e8f61a",
+            "name": "Havalon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "a97d679a-e6d3-4695-98ad-9c849b35754e",
+            "name": "FailZero",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "aa23f084-458b-4909-bd04-976738859c74",
+            "name": "LWRC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "aa91315a-f723-4c42-9d32-effb79950e81",
+            "name": "Engineered Materials Inc. DBA Tetra Gun",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "aaf04590-bb8c-4228-8ddd-658445d493c6",
+            "name": "Crucial Concealment",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ab08b6c5-aa14-4905-adcd-574113dd80c5",
+            "name": "Samson",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ab7df81e-ae0f-41f3-8f33-80085e51ffbb",
+            "name": "Edge Eyewear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ab8840c7-392b-4c22-ba5f-32e8746fec01",
+            "name": "Quality Archery Designs",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ab910326-db4c-457a-bba3-847e2e014f5c",
+            "name": "Energetic Armament",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ab9dc273-db27-412d-8fc2-708056c8df76",
+            "name": "Feradyne Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "abc09ae4-2f28-48ce-9ee9-0e185c0f663a",
+            "name": "Gilmore Sports Concepts",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "abd0e495-d87c-4ed2-a03a-dac8af462f13",
+            "name": "CenterPoint",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ac234ac3-9a7a-4f1b-95a1-afa75fa8edac",
+            "name": "Fechheimer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ac643e94-8e26-4cd5-83dc-23fa06f62718",
+            "name": "Sako",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ad31603a-9e99-48a7-8627-da1744260358",
+            "name": "Hi-Point",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ad46990f-e56e-42bd-8869-3f83becf277f",
+            "name": "Tacfire Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ad7dcbd4-78a6-4359-9f77-8234740d3c97",
+            "name": "Nocpix",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ad8609c7-d787-4be3-a012-7bff9a68d9b8",
+            "name": "Ramcat",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ad9d394a-7c55-4185-a0e0-fe83724e9e25",
+            "name": "NcSTAR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ae23fcc0-4221-419e-a910-4b750182daa3",
+            "name": "XTECH Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ae309ed8-cedb-496e-aac3-61d5a7e78895",
+            "name": "BEAR & SONS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ae43ab92-461f-4b83-a071-5815c3fe459e",
+            "name": "Springfield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ae4e3d53-ff6b-4d61-9965-a3ae77f1f1ab",
+            "name": "AXIL",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ae7c1aab-298a-4b33-ad0e-51bf44b76ea0",
+            "name": "Harvester",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ae826bb7-057b-4c87-b794-93d9af771701",
+            "name": "Remington",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "aeed5782-87a6-4fd3-9887-c5bbf057ddc4",
+            "name": "Yankee Hill",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "af2d67b9-cf0d-4f39-a95b-bc93918a53c2",
+            "name": "SDS Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "af496155-0fb9-4dde-b824-12afb77b4969",
+            "name": "Fletcher",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "af59058e-4942-40ba-a645-6ce721e1f0ca",
+            "name": "Camelbak",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b007b1de-16e4-4dd1-bf30-1e3596e19ce5",
+            "name": "Plano",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b02e9ccf-4ce1-4673-97c3-8854b58b3d32",
+            "name": "Pathfinder",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b06255f7-354c-4776-ae3d-cb886716e4b9",
+            "name": "Desert Eagle",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b06ed595-156c-4f30-a95e-c8c598c6817b",
+            "name": "Norma Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b08b288d-0efb-4247-b9b8-3e2b8a15b743",
+            "name": "Thompson",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b108b6c9-ddcc-4668-92ff-7c796fd9d42d",
+            "name": "Rock River Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b14ce9c7-2b41-491e-82e1-0b84b46bd873",
+            "name": "Swagger",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b18438fe-f30e-45b5-a76f-30b17decb58b",
+            "name": "Rizzini",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b1a57506-76a4-4ceb-902d-f7ab167de5c8",
+            "name": "ETS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b1aae839-62e3-43c4-90d3-6c7c3bf7914f",
+            "name": "Fortis Manufacturing, Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b228959c-651d-45b6-85a5-3cd2aa3a2e2e",
+            "name": "KE Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b2776942-a595-41fa-8fc4-be04576ad04a",
+            "name": "Hammerli Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b330def6-8817-4958-8873-f87807b054e8",
+            "name": "Kinetic Development Group",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b40f8794-2eb8-4d00-9999-dccf71ab9574",
+            "name": "Tight Spot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b4a4a5d2-54e4-4129-9be7-a3c977d5da19",
+            "name": "Moisture King",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b4d16a90-5029-4114-9203-2e2baffa9312",
+            "name": "Area419",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b515b28a-1242-49b4-89d3-099c09a90756",
+            "name": "Live Free Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b5aa6516-7c4e-44b0-b265-98648cdaeaba",
+            "name": "Security Equipment Corporation",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b5baad74-440e-4ba1-a3ff-838b1d4d4cbc",
+            "name": "FSDC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b60a1c49-fb2f-444f-a91e-f8da283eb129",
+            "name": "Caliber Gourmet",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b6f3ad28-4b63-4c13-8159-d8ba9b6b6839",
+            "name": "ARB",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b769c1ec-9c8b-4826-a4d9-8b73b6423cb0",
+            "name": "Thorn Broadheads",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b776b4f4-5278-427c-acd6-3f8c0b57a370",
+            "name": "Juggernaut Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b80106a2-ca85-40b5-87eb-7965ae6ed0e9",
+            "name": "Beretta",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8195985-77cb-4742-8aee-907d5c02a993",
+            "name": "New Frontier Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b826aab0-89f2-4c8c-93f1-a530dc098dd3",
+            "name": "Rugged Suppressors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b82e2c87-4e69-4283-a9bd-b6960f457881",
+            "name": "KAK Industry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b832c4ce-67f2-4358-a60c-6d3897468ffc",
+            "name": "Liberal Tears",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b861c2b6-8601-4ef7-a965-15e086963797",
+            "name": "Fusion Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8630226-6da8-4f85-9d58-6d64503659df",
+            "name": "Evolution Outdoor",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8ce8d6d-bb7b-4ab0-b790-86c002a24208",
+            "name": "Midwest Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8cf684e-79db-40b5-997a-e90258d76d22",
+            "name": "American Hunter",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8d8b9c4-3d50-4067-b80a-2cf4dddc3882",
+            "name": "SDS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8f11a10-9241-490a-ae12-c67a9d36389f",
+            "name": "SCCY",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b8f9758f-2dc1-425d-b1a7-731c7afd19ef",
+            "name": "AVIAN",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b9609a3b-bf11-4da5-b7d5-12d4413965b8",
+            "name": "Wasp Archery Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b9974119-cdeb-4a10-9e77-cbe0342bf19d",
+            "name": "Bayco Products dba NightStick",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b9a24b90-eecd-4239-8b1b-a1deae761971",
+            "name": "Hurricane",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "b9b17f8a-db18-4541-ab7f-efeb3de3bf79",
+            "name": "Harris",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ba0b0f52-eb1c-41f5-aae0-595d42d31cf4",
+            "name": "Capsule Feeders",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "babd0582-9151-4102-89b6-e95fb8e7732d",
+            "name": "Pedersoli",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "baead5f3-abc5-4f98-911d-5d0ff0496542",
+            "name": "cameleon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bb02d48d-a2e2-40a0-9575-3533c430de81",
+            "name": "Eva-Dry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bb233573-9841-415a-b4d3-86de18613612",
+            "name": "POF",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bb239491-5cb3-4ea5-851a-4a4f49f69740",
+            "name": "Hogue",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bb27beb7-78a3-4a85-a8e2-b421416ab944",
+            "name": "Rost Martin",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bb30ce8b-a582-47d4-9bae-79ed8d828b62",
+            "name": "Bushmaster",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bb72b688-641b-4274-8f2b-8011f54a4ecb",
+            "name": "Elftmann Gun Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bbf40349-82b6-4f73-8cb0-c4cd59672a5a",
+            "name": "Bastion",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bbf74912-e855-4fbb-8646-9d52c241dc1b",
+            "name": "Shield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bc4639dd-c3b0-4dc9-9d6e-11c4edf5e80a",
+            "name": "Bee Stinger",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bcab762b-6bdb-4ec6-9796-d5d965008731",
+            "name": "Blazer Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bcca1063-e1dc-41e3-9f77-376a8f93c41b",
+            "name": "Armscor",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bcdf46f0-7529-4d7f-ac46-0bb5d4e348e3",
+            "name": "Speedwell Targets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bcdfd752-1eb2-493b-83e8-07af5c21f895",
+            "name": "Uncle Mike's",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bce8dca1-0cc1-4352-85fe-a9f19541d609",
+            "name": "HME",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bd6d59f7-f388-4ea3-b68d-0c0f919d5f72",
+            "name": "Summit Tree Stands",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bda40c61-991a-4afc-986d-46a457b8e446",
+            "name": "Spandau",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bda4d17f-3762-47a6-b467-359b6399c1ac",
+            "name": "Shadow Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bdd572f5-18c0-41e0-9f65-1dd0db2dbff0",
+            "name": "Lansky",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "be002e8a-1c2a-4967-a1bb-230fb4a512cb",
+            "name": "Johnny Stewart",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "be0901ef-605d-4c6b-b16f-416de8123aeb",
+            "name": "BP Tactical DBA Crucial Holster",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "be84e062-0e22-4e0c-a3d9-e6f13b997741",
+            "name": "Tactical Solutions",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "be86cece-9c17-4e09-9fbb-098fbb749151",
+            "name": "Migra Ammunitions LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "beac820b-5141-420e-94d1-2d5b8d05db6f",
+            "name": "C&E Innovations DBA Amend2",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bedd95fc-89ae-4707-8439-ccbc4140ba74",
+            "name": "J.Dewey Mfg.Co.Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "befaaf4a-b9b8-4377-abff-37e498629d95",
+            "name": "Byrna Technologies",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bf2720b8-9b67-44f1-a59a-7430d01697b2",
+            "name": "M-PRO 7",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bf67f0a1-f4c5-478a-b029-c47759024744",
+            "name": "Mission Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bf682924-b0c8-4f42-8c8d-d6fc1e93e9f7",
+            "name": "Tikka Magazines",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bf97694c-ba32-4aa2-b290-36cf8e80fa6e",
+            "name": "Mantis",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "bfd631d3-75bd-4b03-b4c6-d74d84763d76",
+            "name": "Lehigh Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c0a9e7bb-577a-490d-9a23-fdd89af2f888",
+            "name": "Swhacker",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c0daf108-bfc7-43b7-b035-012d3e7c5db5",
+            "name": "Homeland",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c18dfa82-2ef2-439b-bab6-86cd7e197b64",
+            "name": "Bear Ops",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c1cc1034-af11-4336-97fc-669df8bee964",
+            "name": "Nite Lite Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c1d4a042-bc72-4872-b6bc-e6c73db6390d",
+            "name": "American Tactical Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c1d7d57b-c8a3-4398-95c3-690881c408b6",
+            "name": "Kick Eez Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c1e11542-c586-45b4-be60-2ba531de067f",
+            "name": "Brass Guys Llc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c1fad5b5-88f2-4b9c-af04-48db2fb57934",
+            "name": "Double Tap Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c22d7673-43cb-4d68-9fe6-5701b6ae49cc",
+            "name": "Bootleg",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c25fd674-6d01-4d2f-90bf-0294174abf89",
+            "name": "TACTACAM",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c2939929-d75a-4ed3-bb6a-0379a7e02a8c",
+            "name": "Warne",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c2d3982c-2f33-409f-8048-5e45348a3aef",
+            "name": "Trophy Ridge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c3030ca7-2309-4555-a9f8-15c344f5018e",
+            "name": "Power Belt Bullets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c33b7ffe-9e23-4655-b3bc-65c1b0800f9e",
+            "name": "Do All OutdoorsLlc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c3449614-4a0a-4ad0-b3e3-69d2492a828a",
+            "name": "Tanfoglio",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c357d930-ed44-4e2c-9e88-9f96a2051ad8",
+            "name": "GunfightersINC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c361240e-6cc2-40fe-af9c-67f56b3e53b5",
+            "name": "Night Stick",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c37b399b-985f-418e-8860-576ddc1182f6",
+            "name": "BOG",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c3931dc2-c5b4-4230-a95b-ca5a346b5c99",
+            "name": "Slip 2000",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c3a52ebb-7a5d-493c-8e2b-13a79c2b7a6e",
+            "name": "Frankford Arsenal",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c3c413ed-b5f6-4b8e-a4aa-c8c4cbd7b1fb",
+            "name": "Sauer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c4074b5c-c030-437e-a635-a519f88b6b11",
+            "name": "Vihtavuori",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c411dd81-71fc-4f57-9ae5-ca7702a362a7",
+            "name": "Tac Shield",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c45fa6b9-0a0f-49b4-9995-4e449d1cc71c",
+            "name": "Iver Johnson Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c48d55fb-7edf-478d-8fc8-2296015c726d",
+            "name": "Patriot Ordnance Factory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c4bbac73-eabb-485a-9196-6a4c7474310a",
+            "name": "BSA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c50b7898-e690-4db3-aa89-2f9fe0d2384d",
+            "name": "Bond Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c52e2b52-f77e-4e9b-9ba0-869610e301d1",
+            "name": "Easton",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c57f3418-2471-4c1c-b64a-1f8b544a12b4",
+            "name": "Winchester",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c600f995-e7f3-4eba-b195-820b45247a8f",
+            "name": "BTI",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c6474c93-1bf0-4475-ad8e-4155b5ff74b9",
+            "name": "Mec-Gar USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c6854c55-1c05-4a82-b24c-36421d1e6225",
+            "name": "Firearm Safety Devices",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c68b0f0e-5451-46af-bfd7-8f75363edc68",
+            "name": "Gator Waders",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c702e61c-240e-45c7-b8ca-46483d43ba19",
+            "name": "FN",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c7a9221f-f094-45e1-bc0c-5ada5055a647",
+            "name": "Mojo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c8160734-3f13-4fe9-9631-ab1bc3fd160b",
+            "name": "Gatco",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c818cbcb-ae99-4409-9582-435d193920d3",
+            "name": "Inland",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c82fce86-cc9f-4912-9c8d-b4f10513503e",
+            "name": "Riton Optics",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c849d56a-9fc1-4f15-8ec9-762ab1b5b5df",
+            "name": "HEVI-Shot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c84b976e-5464-49af-8117-ce5912f40288",
+            "name": "Arex",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c862e542-7ecd-495c-9805-9ed36da94313",
+            "name": "Fobus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c86f8186-2353-4ade-86c8-81e029afa7fe",
+            "name": "Sticky Holsters",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c884dc6f-f353-4ae1-bb81-7128f6d74219",
+            "name": "Wheeler",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c8eccfe3-0469-4327-a945-5f497af4b132",
+            "name": "Steyr",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c92723d8-ac83-4f11-8e78-03201f48fce3",
+            "name": "American Buffalo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "c9ec02f2-ca46-4e7a-b947-fe402bd21772",
+            "name": "PSP",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cb426cdf-2c8d-4514-b496-dd821b72ad23",
+            "name": "HSM",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cb5794e3-1203-4ead-aeb4-486a8a736a8c",
+            "name": "Plano Molding Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cb6bc24c-d3e9-45e5-b94c-67be2e198403",
+            "name": "Personal Security Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cbda51ce-0b1c-4f1c-b377-ba83f4a4e225",
+            "name": "MagnetoSpeed",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cc401d4e-0043-4284-b10c-831cd1e9873e",
+            "name": "RWS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cc490b6d-9640-4cd3-8e02-652b5004884e",
+            "name": "Stack-On",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cc55b462-84fd-42bb-8400-1fb89ed815a8",
+            "name": "Fostech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cc9f8f9c-d128-44fc-99dc-5c1a2ed825d8",
+            "name": "Sentry Products Group DBA Scopecoat",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ccede7e8-f225-4ac4-a3ad-6c012eaf134b",
+            "name": "SDS Imports",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cd095849-e3ff-47a4-bb91-e7f7497008a7",
+            "name": "Millett",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cd62e1fe-5374-42ec-b231-41dd83f4ec97",
+            "name": "Alien Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cd8c4a57-e879-48b1-a657-5cddbde4ea60",
+            "name": "Minox Usa Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cdb62dda-586b-4ee3-8b7e-71577b4aaa7b",
+            "name": "Tenpoint Crossbow Technologies",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ceb446bb-0ffb-4c61-9695-e9fef3ab64bb",
+            "name": "Proof Research Inc",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cf56ef28-ab8f-4d08-957c-50f5f8a6c5d2",
+            "name": "Crossfire",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cfdf8bd9-d0e8-4046-a6ac-c9c48e3990d0",
+            "name": "C-More Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "cff84cdc-fbd1-4203-8c4a-eb45078c528b",
+            "name": "DeSantis",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d06138de-2be9-44de-8a52-bf3e903c9d12",
+            "name": "ATI Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d07100ce-42e2-4306-843a-c6cb1bca4e55",
+            "name": "Drago Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d0b1b739-f7f5-4301-a7cb-7974247f6fba",
+            "name": "Sellmark Corporation",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d0ea29d7-25e6-4856-90a4-bcfa37fa400a",
+            "name": "SPY",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d14e1f70-245e-4739-96ce-20b1061bf639",
+            "name": "HABIT",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d17eb8f9-15bc-4409-8c78-e414ff22569b",
+            "name": "Whitetail Institute",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d1aac8c2-e8fe-4216-8060-3e6cc6da42a6",
+            "name": "Battenfeld",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d1c71da8-06dc-4a9a-9476-056e56fb4539",
+            "name": "Armalite",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d1e7cbac-4f2e-4ccd-9755-93be3fb5ec2c",
+            "name": "Energizer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d1e82b68-25e9-431c-af7f-a2409a177565",
+            "name": "Nosler",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d1fd31f0-6cc1-4109-9547-e11fd2a11429",
+            "name": "Tenzing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d20f7c7e-2781-4b55-83f6-59ceae672f77",
+            "name": "Muzzy",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d21b25c5-ff97-4d96-99b9-6017280c37f3",
+            "name": "BCM",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d222111c-22f9-4850-b5db-d1df535ea14f",
+            "name": "Auto Ordnance",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d27705cb-cbfd-40bd-9be5-435b1de7af4d",
+            "name": "Snap Safe",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d27da7ca-659f-41a9-938f-36ffd860c731",
+            "name": "El Paso Saddlery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d2912e8a-5306-4c75-93d6-4d18d9965e19",
+            "name": "Ram-Line",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d2987c3a-a3d3-422b-a9fd-4496c64433dd",
+            "name": "Shooter's Choice",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d2e987ee-eec3-41c9-a094-de0914ed66a8",
+            "name": "FMK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d3751e02-cf05-4975-8714-63ddd074fdaa",
+            "name": "AXE",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d3d90065-daf7-42d4-9e2c-aa2f8f42d4ae",
+            "name": "Great Lakes Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d3e90931-89cc-4ded-abe8-0a755cd1e36b",
+            "name": "Stag Arms LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d4c5d92c-6935-4361-9b2c-ce30db604940",
+            "name": "Johnson Outdoors Inc DBA Eureka Tent Jetboil",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d4fe903d-5d05-4e76-8431-a1522a7b19af",
+            "name": "AKKAR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d54ff5ab-a461-4db3-9ff3-63fcce0282d6",
+            "name": "Gun Guard",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d5b14f31-60c4-4dfd-a3b0-ac67dd218a90",
+            "name": "Wicked Tree Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d6325719-7dd9-4b88-b089-b048b32533c4",
+            "name": "American Precision Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d666bad3-9ac8-4561-a32f-54927165cfe1",
+            "name": "Burn Proof Gear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d6a8014d-d087-41a6-8c46-83283ed58d5a",
+            "name": "Riton",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d6ce4cba-e245-4e29-baf2-e0470885b948",
+            "name": "Williams Gun Sight Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d6ea20bd-0496-4202-8167-21c81ae158ef",
+            "name": "PTR Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d7249c20-d1e4-4112-b624-47dc84a7bc51",
+            "name": "Protektor Model",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d748d8e5-6b49-4750-a52d-b6340b1e439d",
+            "name": "Muddy",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d74c129d-a44c-4b55-b7dd-8bdc1a79fbdf",
+            "name": "Flitz International Ltd",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d7b37e7d-896a-40f2-be12-17ab71141d9b",
+            "name": "Q",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d7bc3790-766c-4c1e-8ea3-b6b6829433f2",
+            "name": "Sentry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d80c9999-851b-4102-9d75-f968f606545a",
+            "name": "American Defense Mfg.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d852ec44-a49f-44ec-af33-67c8318c4feb",
+            "name": "Avian-X",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d882be57-5c9e-4001-9241-f5ab3121c3bb",
+            "name": "Liberty Precision Machine",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d88b30c3-5b63-4085-a1a9-b292d2aaaad1",
+            "name": "Adaptive Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d8a73e28-35b6-4683-8bfb-c4f7e6f04d08",
+            "name": "FightLite",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d8d2ab94-563c-4b0d-84c2-f4e4180438f5",
+            "name": "Bear Edge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d8df424f-a4bc-45fe-abc2-6fcf0916ffb6",
+            "name": "Allen Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d8e7f298-59e9-48a9-99aa-e4a2d7568f2b",
+            "name": "Night Fision LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d944f70a-7fe4-4b50-b34f-9f4f87fe7f96",
+            "name": "SOG Knives & Tools",
+            "description": "SOG Knives & Tools",
+            "url": null
+        },
+        {
+            "id": "d95e814b-d016-4b33-9e9d-737ef465c48a",
+            "name": "Mtm Molded Products Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d9aad5ed-75f3-485e-b57a-c190c232502a",
+            "name": "Four Peaks",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d9c73c62-32c0-4068-8898-dbfc4d457a40",
+            "name": "Tokarev",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "d9deada2-e18c-4da6-8366-827a400d83e8",
+            "name": "Rio Outdoors Corp",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "da36a3fe-30d7-476c-8f1b-41e526adbbae",
+            "name": "Nordic Components",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "da3b50e5-bc80-49d5-94af-a4730488f060",
+            "name": "Talley",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "da69c398-f8e5-4647-839f-872b882aea60",
+            "name": "Chiappa Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "da95c629-b697-450c-b5e7-4e906c2b318e",
+            "name": "Howard Leight",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "db278046-171e-4988-8009-97eb3c8e8a66",
+            "name": "Rhino",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dc23b127-6b3d-4d1c-b216-79a35bb91bcc",
+            "name": "Drymate",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dc646bae-a42d-4b41-a7b4-d4993b279c56",
+            "name": "Peerless",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dc7e3f57-4edd-4633-be1d-3195ae4e1a92",
+            "name": "Underwood Ammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dcccce9a-89a7-4260-9951-54aa0fa17647",
+            "name": "Excel",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dcfdeb38-c90b-45b2-9d34-b66e7c9bc1be",
+            "name": "G96",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dd3ecdb8-cbd5-4676-b3da-2e52e46f6ff0",
+            "name": "Heritage",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ddc33394-7fb1-451a-add2-acbe572066f9",
+            "name": "Daisy",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ddf60dab-286d-4c67-a4b5-24d61254afdf",
+            "name": "Swift Bullet Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "de102234-8702-4ad5-874c-a25eed1adc9a",
+            "name": "Seekins Precision",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "de58adac-659a-4ccc-bccc-77fb1522810d",
+            "name": "Audeo Sum Inc DBA FrogLube",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "de65c79d-cd42-4acf-905c-55497c283609",
+            "name": "American Technologies Network",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "de894b77-fe9b-4b0a-88b3-57e45cc1f3e4",
+            "name": "Koola Buck",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "deb089b8-b2f3-4ba7-ae5c-952bf0c9b793",
+            "name": "SureFire",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "deba1062-c75b-4dc6-b25c-154b857293e2",
+            "name": "SB Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "deba9fb3-b367-497d-8b28-02a839b8286b",
+            "name": "On Time Wildlife Feeders",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dee30eb4-5302-49e5-a6c6-163777be71b8",
+            "name": "BYRNA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "deef6bbb-6c4f-49b1-9f24-43fa0749bd7b",
+            "name": "Smart Reloader (Helvetica Trad",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "df326bfe-d2da-465c-a855-00b3bcbd237c",
+            "name": "Vault Case",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "dfdb005c-97e2-45af-a118-c3bcd56d0160",
+            "name": "Block",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e01489a9-4692-4eed-ae7d-19e4447833d3",
+            "name": "L-3 Communications- Eotech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e02f9708-aaac-4525-8b02-aa91d24e1aae",
+            "name": "JERENT ENTERPRISES SONIC BOOM",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e09d8717-bc32-40e2-9f8d-1e7a9736a67b",
+            "name": "US Palm",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e0bf4892-f492-4480-88d1-e3eacd49ac62",
+            "name": "CGS SUPPRESSORS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e0dbffd6-5a21-4930-b2f0-c5abd3362397",
+            "name": "Wolf",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e112b56f-0fa9-4c0d-9218-fa563d9d1973",
+            "name": "UDAP",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e1407998-8f43-4dec-8e4c-a605ca420e87",
+            "name": "Hot Shot Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e156260b-a720-4498-99b5-badfb0e71da4",
+            "name": "PMC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e20d77a1-aec8-4db7-9d9c-d1509589a6fa",
+            "name": "Aimtech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e21ac271-e350-4881-a193-a3fab20982b2",
+            "name": "Adventure Medical Kits",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e2230724-b7d6-4859-bd32-3f483c0575ef",
+            "name": "CANIK",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e25c8e93-314a-43d9-ae12-4e46438cd280",
+            "name": "Huntego Limited DBA Cleanshot",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e2662157-17e6-44e5-9bda-9e92872908cb",
+            "name": "Viking Tactics Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e26d9c34-3dc1-47a0-977e-9c8982cb8ba8",
+            "name": "Quaker boy",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e365d0f6-7279-4501-a8b2-ad04b62e4a38",
+            "name": "FOUR",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e39714af-ab3e-4e51-8fbb-1e603d16289a",
+            "name": "ALG Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e3fe6fa9-db01-408f-b495-db615811b8cf",
+            "name": "Browning Clothing",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e42d2938-97ce-4891-ab8e-2c529ed114fd",
+            "name": "Knight Rifles",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e50bf8c2-1d0f-437f-9341-c4b2a796400a",
+            "name": "Spypoint",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e50c640a-a52c-4951-90c8-7834134d3d82",
+            "name": "Mechanix Wear",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e55a263f-1860-44be-860f-481c4841a5e3",
+            "name": "Konus",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e5d74b7c-16e3-45ab-8cd8-db78d7a108ce",
+            "name": "Hunter's Kloak",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e63e83f2-70d7-42b4-9ced-2f14d3a4f64a",
+            "name": "Andro Corp Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e744f647-71af-4857-89c0-25ba8121978a",
+            "name": "Iosso Products",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e77b309f-48ce-469c-97fb-f9bfb5714e6c",
+            "name": "Retay",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e77e0fd1-b31e-4ed7-a214-910b0daab7b2",
+            "name": "RS Regulate",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e77e268d-5276-45b6-a3b6-c9c5f11ad08d",
+            "name": "LUCID OPTICS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e79b44c7-7e67-4e6c-99e2-1239c76bae9c",
+            "name": "KCI",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e7abde01-da17-4226-9136-731130cd5968",
+            "name": "Amend2",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e7b9db9e-59ac-43ef-a09f-eceb1b394991",
+            "name": "Carlsons",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e7e3be1f-7bdc-4314-9780-088e695ff3c7",
+            "name": "Speer Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e802900b-991d-47fb-bca0-94c8cf130761",
+            "name": "BenchMaster",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e89e85f3-7dad-45e7-b8e4-f39af91ec3ff",
+            "name": "30-06 Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e89eb7a6-f5ef-4709-8284-ef2ad7407af9",
+            "name": "Taylor's & Company",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e901ec29-f29f-4f1c-a264-5575dd97ae55",
+            "name": "Cross Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e90d9689-e987-4d56-a39c-9b61e2117485",
+            "name": "ANECHOIC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e9420223-186a-4a52-9ccf-7bd163c21f19",
+            "name": "Civivi",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e9531388-024d-4740-a6b7-6817233e120f",
+            "name": "Nosler Bullets Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e976ff76-5b68-4eff-9555-260cb5c8fd14",
+            "name": "OKAY Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e99b4b71-dcd1-4a1d-881d-239c7db93899",
+            "name": "Riley Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "e9f15b12-abe5-466c-9bf8-bd4727910aac",
+            "name": "Element Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eaa36887-1735-47f6-b78c-32d4b41f290f",
+            "name": "BreakFree",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eac9bb44-cac0-4874-87c6-ac44e668d83a",
+            "name": "TriStar",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eb38b110-d785-4251-a153-b48762d5c590",
+            "name": "Military Arms Corporation",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eb47836f-3a12-4852-bfd0-afcefc771a75",
+            "name": "Redding Reloading Equipment",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eb47d618-2dbe-4f52-aaeb-67645c259c85",
+            "name": "Atomic Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eb6505a8-fe00-4820-ae82-6eb379532ffe",
+            "name": "Champion",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eb9a1d17-903d-49c3-9c01-727172fd2ac0",
+            "name": "Volquartsen Custom",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eb9a7f5f-c37e-4217-9855-bb4a8291527c",
+            "name": "Just Right Carbine",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ebf1ead0-334c-4a36-92d9-67b9f1be8b23",
+            "name": "Daniel Defense",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ec2c5521-3ddc-4d41-bafd-837a87ab2f06",
+            "name": "Nomad",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ec3e4d1e-580e-47c1-86c1-340489b291ec",
+            "name": "BulletSafe",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ec4180ca-2d1c-4397-8f36-777d765d0fde",
+            "name": "Bear & Son Cutlery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ec571bc6-e8c1-478c-a541-749fc9e55052",
+            "name": "Bulldog",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ec5f0554-470f-4111-acdb-54549ebcb125",
+            "name": "Code Blue",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ed215d0d-c818-4759-bb7c-b49c6958d291",
+            "name": "Shooting Made Easy",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ed984668-17ab-40ee-af84-081331f3d138",
+            "name": "Woodhaven Calls",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "edc6112a-67d9-4077-ba5a-f50dc77a8e68",
+            "name": "B5 Systems",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "edc8c2de-9901-404b-a196-4e0bc60d2d2e",
+            "name": "Spyderco",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ee438c9f-06b8-4787-85aa-b1ffeb1d38f6",
+            "name": "Cloud Defensive",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ee87c407-4bdd-416d-906a-2644597ea410",
+            "name": "BLS Supply",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eeacf8e9-b88e-4524-9d07-88d03225dba4",
+            "name": "APF Armory - Alex Pro Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eeee6667-7cc7-4f7a-9226-24edc1a396eb",
+            "name": "Blaser USA Inc.",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "eef04451-bbb0-4371-9876-ffbf2e87fe3b",
+            "name": "Liberty Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ef079a5f-3c74-4721-ad54-12ec4480ba9f",
+            "name": "Ultradyne",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ef25bfb2-bcd0-48ff-868b-03d081f1a272",
+            "name": "Grand Power",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ef675af4-c7c1-41f6-aa77-308f63654726",
+            "name": "Phoenix",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ef863092-3ffa-4ccd-b304-83a676909cf4",
+            "name": "Big Shot Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f0015218-22a4-4f66-9fa5-354ce69e2376",
+            "name": "PSE Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f002caf8-8673-47ad-8ab6-70402d28be51",
+            "name": "Columbia River",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f01b2292-d543-4f94-963d-9a6e10c6bef6",
+            "name": "Pro Ears",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f0583222-6fbd-4e13-bb81-89b2ccf36518",
+            "name": "Holosun",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f05bc2d8-b3d3-4742-b048-4c438a5059bf",
+            "name": "PowerBelt Bullets",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f0bf503b-93d1-4ec1-86ec-974b2c79cdfa",
+            "name": "Grim Reaper",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f105757f-1484-4cf4-b3d7-5459fb92e9f9",
+            "name": "Uncle Henry",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f170dac0-913d-4d6b-8e4d-e3875ded87ef",
+            "name": "Scent Thief",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f1826fcb-a4da-4eb8-b99e-761bf957131c",
+            "name": "RapidPure",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f20ba62a-3d26-4289-9efa-7047bec43bf7",
+            "name": "Haas Outdoors",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f2ac897d-f1d3-47c4-9166-6ec9840286ea",
+            "name": "CCI",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f3af80c4-b9b1-4197-be04-07753d2566f1",
+            "name": "BlackPoint Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f3b0d14a-a416-4da9-844c-41ffd1a9cac0",
+            "name": "Rhino Blinds",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f3b98bce-5eef-432d-98b8-2db0282b5b65",
+            "name": "Military Armament Corp",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f3e4bc81-31f4-4d44-921e-ee4bc1fefc1d",
+            "name": "Hodgdon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f4393808-949b-485f-8eb5-08bb7d71057a",
+            "name": "Lancer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f4baa845-d724-42ff-b050-34585ad2a443",
+            "name": "RNT Calls",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f4c7fd13-2187-4841-9a9c-1cabef3ffdfa",
+            "name": "Mauser",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f545d4d0-d590-484e-8108-36a142d4e670",
+            "name": "Meprolight",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f58b4e10-c49c-4fba-91bb-5503be88343e",
+            "name": "Millennium",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f59366fc-18c6-4bd7-bac1-9b303d9800b6",
+            "name": "Rayovac",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f59a8689-2f3e-48ed-90dd-c8aabdd25c53",
+            "name": "Covert Scouting Cameras",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f5c8e430-2d46-4572-80e7-d4ff94ec3411",
+            "name": "Benjamin Sheridan",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f614ccbc-1de7-49fd-8f6b-2dceefc1ac57",
+            "name": "Advanced Technology",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f6198845-fdb3-4199-a356-11cce5474201",
+            "name": "Nose Jammer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f64bcd0d-83aa-43ca-81a0-0ba6ce36243c",
+            "name": "Lightning Ammo",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f69e5678-becd-4079-8431-9304867e52bc",
+            "name": "STREAK Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f6d75fc9-4c7c-4f2c-aabe-5e84e973a06e",
+            "name": "Wraithworks",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f7358445-96f5-478b-84b1-bb8943b5deea",
+            "name": "Berry's Mfg",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f7722a94-842a-43e9-aff9-3195bd14dc84",
+            "name": "Dead Air",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f7b8b344-4e73-4735-95f1-7adf1491a504",
+            "name": "Faxon Firearms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f7ca860b-309a-464a-8ebc-f8a248c216d2",
+            "name": "Wicked Ridge",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f7da4bd3-f2b5-4f81-abf0-0d32408eb29a",
+            "name": "Elftmann Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f8136214-0e7a-4a2b-8696-0a87d5b6623f",
+            "name": "Vista Outdoor",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f838b7cb-a063-46bb-9cb5-baae7feb69c0",
+            "name": "Mossberg",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f84736de-9e17-4d02-b0ee-1ab54130003b",
+            "name": "Bog-Pod",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f87389a5-7d2d-4814-ab06-674fd6f2189d",
+            "name": "Alliant Powder",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f87b3533-1c80-44ea-929a-e8f00d2eaf5c",
+            "name": "Michaels Of Oregon",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f89da7c7-ff00-4997-9b34-976d1e82771c",
+            "name": "North Pass Ltd. Hiviz",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f8d4191a-1622-4f89-82de-05ad1a1859b7",
+            "name": "Bear Archery",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f8fc6a72-7875-419a-91a1-899dcc15cea6",
+            "name": "MTN OPS",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f916d7ef-63f9-419a-88e7-d8dfe5bf7009",
+            "name": "North American Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f92b8f51-788a-47ba-8af1-28f343e5f2d1",
+            "name": "Ravin Crossbows",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "f9d5b226-5b79-412a-a7df-1ae1e145be0b",
+            "name": "Cuddeback",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fa6eb5bc-2639-4fae-9817-a4c041b463d8",
+            "name": "Trailblazer",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fa9ce2fd-ffa0-4007-8e2c-3bf4242776cb",
+            "name": "CVA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "faa6a832-d024-478c-8d8b-dc949e5806c7",
+            "name": "SCCY Industries",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "faf12fab-186d-4096-a21e-fe2401e99886",
+            "name": "Citadel",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fb35b2bc-1557-428f-b84d-446682b6f96a",
+            "name": "GBRS Group",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fbb23648-2e35-4b59-818a-ea14b4aca6e0",
+            "name": "God'a Grip",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fbf08ac5-5cec-4a35-9b2d-302c8cdb9ffa",
+            "name": "Charter Arms",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fc38af62-4459-4461-bc1d-44258169ace9",
+            "name": "MKS SUPPLY LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fca67b3e-a009-45bf-95ec-d616d5a86f10",
+            "name": "Striker",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fce6317b-966f-4bd4-bce7-aa6b289ed66d",
+            "name": "Hera USA",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fd7747bc-55ec-4b58-8aa3-cf529a337fac",
+            "name": "LaserMax",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fd78897f-989c-47af-a322-536e57ab7ec5",
+            "name": "BLACKHAWK!",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fdd75861-6939-4ec0-bc19-5aa2c3008ae6",
+            "name": "MTM Case-Gard",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fde931af-4743-4160-94a1-fb16565a02a5",
+            "name": "LanTac USA LLC",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fe37f36b-4c54-4bd5-a3f9-d0f149aa6c32",
+            "name": "Lee Armory",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fe4527c8-de03-4d16-b136-8c468169db43",
+            "name": "ZEV Technologies",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fe71153d-fdad-4b27-9050-b1672220a9a7",
+            "name": "Action Target",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fe84f2c5-1cc1-4ee9-b8a0-0efca18cb428",
+            "name": "Timney Triggers",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "feb19ce8-c314-4e8b-b64a-97bb45fa760d",
+            "name": "Crimson Trace",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "fee95267-956e-49fb-aebc-00de0d78aef6",
+            "name": "Fox Labs",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ff2a54be-2239-4dda-bf43-8b912f79ad44",
+            "name": "Thermacell",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ff3da624-0df9-498a-a755-94b8da6a56d6",
+            "name": "ADI World Class Ammunition",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ff48d553-6af7-4951-a36c-68b4b9348987",
+            "name": "Magtech",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ff62568f-d98e-4884-9db7-9ed7388dee81",
+            "name": "SGM Tactical",
+            "description": null,
+            "url": null
+        },
+        {
+            "id": "ff7122c9-0d32-4e30-9309-7e77bbda3061",
+            "name": "G-Code",
+            "description": null,
+            "url": null
+        }
+    ]
+}

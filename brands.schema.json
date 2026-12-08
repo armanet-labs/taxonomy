@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Armanet brands",
+  "type": "object",
+  "required": ["version", "released", "license", "brands"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "pattern": "^v\\d+(\\.\\d+)?$" },
+    "released": { "type": "string", "format": "date" },
+    "license": { "const": "CC-BY-4.0" },
+    "brands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "description", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "format": "uuid", "description": "The UUID of the item. Armanet does not give this ID to a different item." },
+          "name": { "type": "string" },
+          "description": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

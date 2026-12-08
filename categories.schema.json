@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Armanet product categories",
+  "type": "object",
+  "required": ["version", "released", "license", "categories"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "pattern": "^v\\d+(\\.\\d+)?$" },
+    "released": { "type": "string", "format": "date" },
+    "license": { "const": "CC-BY-4.0" },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "parentId", "name", "path", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "format": "uuid", "description": "The UUID of the item. Armanet does not give this ID to a different item." },
+          "parentId": { "type": ["string", "null"], "format": "uuid", "description": "ID of the parent category, or null for a top-level category." },
+          "name": { "type": "string" },
+          "path": { "type": "string", "description": "Names from the top-level category down to this one, with \" > \" between the names." },
+          "description": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Armanet cartridges",
+  "type": "object",
+  "required": ["version", "released", "license", "cartridges"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "type": "string", "pattern": "^v\\d+(\\.\\d+)?$" },
+    "released": { "type": "string", "format": "date" },
+    "license": { "const": "CC-BY-4.0" },
+    "cartridges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id", "name", "slug", "brandId", "saamiName", "saamiAbbreviation", "cipName", "description",
+          "cartridgeClass", "ignition", "caseType", "primer", "parentCase", "designer", "yearIntroduced",
+          "commercialAvailability", "bulletDiameter", "boreDiameter", "grooveDiameter", "neckDiameter",
+          "shoulderDiameter", "baseDiameter", "rimDiameter", "rimThickness", "caseLength", "cartridgeLength",
+          "twistRate", "maxPressurePsi", "maxPressureBar", "bulletWeightMin", "bulletWeightMax",
+          "velocityMin", "velocityMax", "shellLengths", "compatibleCartridgeIds"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "format": "uuid", "description": "The UUID of the item. Armanet does not give this ID to a different item." },
+          "name": { "type": "string" },
+          "slug": { "type": "string" },
+          "brandId": { "type": ["string", "null"], "format": "uuid", "description": "ID of the brand in brands.json that Armanet links to the cartridge. Null if there is no brand or the brand is not active." },
+          "saamiName": { "type": ["string", "null"] },
+          "saamiAbbreviation": { "type": ["string", "null"] },
+          "cipName": { "type": ["string", "null"] },
+          "description": { "type": ["string", "null"] },
+          "cartridgeClass": { "enum": ["Centerfire Rifle", "Centerfire Pistol and Revolver", "Rimfire", "Shotshell", null] },
+          "ignition": { "enum": ["Centerfire", "Rimfire", null] },
+          "caseType": { "type": ["string", "null"] },
+          "primer": { "type": ["string", "null"] },
+          "parentCase": { "type": ["string", "null"] },
+          "designer": { "type": ["string", "null"] },
+          "yearIntroduced": { "type": ["integer", "null"] },
+          "commercialAvailability": { "type": ["integer", "null"] },
+          "bulletDiameter": { "type": ["string", "null"] },
+          "boreDiameter": { "type": ["string", "null"] },
+          "grooveDiameter": { "type": ["string", "null"] },
+          "neckDiameter": { "type": ["string", "null"] },
+          "shoulderDiameter": { "type": ["string", "null"] },
+          "baseDiameter": { "type": ["string", "null"] },
+          "rimDiameter": { "type": ["string", "null"] },
+          "rimThickness": { "type": ["string", "null"] },
+          "caseLength": { "type": ["string", "null"] },
+          "cartridgeLength": { "type": ["string", "null"] },
+          "twistRate": { "type": ["string", "null"] },
+          "maxPressurePsi": { "type": ["integer", "null"] },
+          "maxPressureBar": { "type": ["integer", "null"] },
+          "bulletWeightMin": { "type": ["string", "null"] },
+          "bulletWeightMax": { "type": ["string", "null"] },
+          "velocityMin": { "type": ["integer", "null"] },
+          "velocityMax": { "type": ["integer", "null"] },
+          "shellLengths": { "type": ["array", "null"], "items": { "type": "string" } },
+          "compatibleCartridgeIds": {
+            "type": "array",
+            "items": { "type": "string", "format": "uuid" },
+            "description": "IDs of the active cartridges that a chamber for this cartridge also accepts, such as .38 Special for .357 Magnum."
+          }
+        }
+      }
+    }
+  }
+}
